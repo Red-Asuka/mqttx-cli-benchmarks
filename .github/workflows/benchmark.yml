@@ -1,0 +1,64 @@
+name: MQTTX CLI benchmarks
+run-name: ${{ inputs.profile }} · Node ${{ inputs.node }} vs Rust · ${{ github.run_number }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      node:
+        description: Node release tag in emqx/MQTTX
+        required: true
+        default: v1.14.1
+        type: string
+      rust:
+        description: 'Rust release tag or ci:<artifact ID>:<binary SHA256>'
+        required: true
+        type: string
+      profile:
+        description: Pilot for chart review or full for repeated measurements
+        required: true
+        default: pilot
+        type: choice
+        options: [pilot, full]
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  compare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: ${{ inputs.profile == 'full' && 350 || 35 }}
+    env:
+      MPLBACKEND: Agg
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Prepare report tools and verify the harness
+        run: |
+          python3 -m venv .venv
+          .venv/bin/python -m pip install -q -r requirements.txt
+          .venv/bin/python -m unittest -v
+      - name: Download and verify both packages
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NODE_TAG: ${{ inputs.node }}
+          RUST_SOURCE: ${{ inputs.rust }}
+        run: .venv/bin/python fetch.py "$NODE_TAG" "$RUST_SOURCE"
+      - name: Run Node and Rust sequentially against local EMQX
+        env:
+          PROFILE: ${{ inputs.profile }}
+        run: .venv/bin/python benchmark.py "$PROFILE"
+      - name: Render charts and summary
+        if: ${{ !cancelled() && hashFiles('results/samples.jsonl') != '' }}
+        run: |
+          .venv/bin/python report.py results
+          cat results/summary.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: ${{ !cancelled() }}
+        with:
+          name: mqttx-benchmarks-${{ github.run_id }}-${{ github.run_attempt }}
+          path: results/
+          if-no-files-found: warn
+          retention-days: 30
