@@ -106,6 +106,8 @@ Read high-load results as observations of this single-host setup. A busy broker,
 
 The `compare` profile adds 21 workload pairs in the same job. A fresh EMQX container uses the same image digest and 2 MB packet limit. The harness checks the run, CPU and executable digests again. It records one pair per scenario. An observed CLI failure remains in the report. A measurement error fails the job after the remaining cases run.
 
+After [a 4-vCPU run](https://github.com/Red-Asuka/mqttx-cli-benchmarks/actions/runs/51553724359) encountered consecutive connection resets, each edition gets a fresh EMQX container before the 10k zero-interval burst and again before sustained publishing. The previous container stops first. These resets are outside the measured windows. The CLI arguments, sample order and time windows stay the same. The environment records which workloads use this isolation. The earlier run retains its original failed observations.
+
 | Workload | Protocol and interpretation |
 | --- | --- |
 | One-shot end to end | 100 fresh QoS 1 publishers after 3 warmups per transport. The timer starts before launching each CLI pub and stops at the complete JSON record from a connected CLI sub. The two processes use the same edition. Exit time is stored separately. |

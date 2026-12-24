@@ -1,12 +1,16 @@
+from contextlib import redirect_stdout
+import io
 import json
 import os
+from pathlib import Path
+from tempfile import TemporaryDirectory
 from unittest import TestCase
-from unittest.mock import patch
+from unittest.mock import MagicMock, patch
 
 from benchmark import Suite
 from coverage_report import comparable
 from endpoints import JsonStream, SubscriberExit
-from scenarios import CASES, quantiles
+from scenarios import CASES, Extended, quantiles
 
 
 class TestScenarios(TestCase):
@@ -33,6 +37,25 @@ class TestScenarios(TestCase):
 
     def test_quantiles(self):
         self.assertEqual(quantiles(list(range(100, 0, -1))), dict(n=100, p50=50.5, p95=95, p99=99))
+
+    def test_burst_failures_do_not_share_a_broker_with_other_measurements(self):
+        seen = []
+        run = Extended(MagicMock())
+
+        def observe(row):
+            seen.append((row["test"], row["edition"], run.b))
+            if row["test"] == "burst_10k":
+                row["success"] = False
+
+        cases = [(name, "observe", ()) for name in ("fast_10k", "burst_10k", "soak_q0_10k")]
+        with TemporaryDirectory() as folder, patch("scenarios.OUT", Path(folder)), \
+             patch("scenarios.CASES", cases), patch.object(run, "observe", observe, create=True), \
+             redirect_stdout(io.StringIO()):
+            run.run(MagicMock)
+            self.assertEqual(len((Path(folder) / "scenarios.jsonl").read_text().splitlines()), 6)
+        self.assertEqual([ed for _, ed, _ in seen], ["node", "rust", "rust", "node", "node", "rust"])
+        self.assertIs(seen[0][2], seen[1][2])
+        self.assertEqual(len({broker for _, _, broker in seen}), 5)
 
     def test_comparison_coverage(self):
         self.assertEqual(len(CASES), len({name for name, _, _ in CASES}))

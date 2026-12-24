@@ -1,5 +1,5 @@
 """Paired application tests on the runner that measured the standard profile."""
-from contextlib import contextmanager
+from contextlib import ExitStack, contextmanager
 import csv
 import json
 import math
@@ -18,6 +18,7 @@ from endpoints import JsonStream, Relay, SubscriberExit, confirm, pace, producer
 SENT = "packets.publish.sent"
 SUBACK = "packets.suback.sent"
 IN_BYTES = "bytes.received"
+FRESH_BROKER = ("burst_10k", "soak_q0_10k")
 
 
 def quantiles(values):
@@ -50,8 +51,11 @@ def ident(row):
 class Extended:
     def __init__(self, suite):
         self.s = suite
-        self.b = suite.b
         self.rows = []
+
+    @property
+    def b(self):
+        return self.s.b
 
     @contextmanager
     def cli(self, r, args, pipe=False):
@@ -312,12 +316,16 @@ class Extended:
                  rss=median(points), low_rate=min(s["rate"] for s in slices),
                  cpu_per_million=total["cpu_seconds"]*1e6/total["received"], target=10000)
 
-    def run(self):
+    def run(self, fresh_suite):
         for i, (name, method, args) in enumerate(CASES):
             for pos, ed in enumerate(EDITIONS[::(-1 if i%2 else 1)]):
                 row = dict(test=name, edition=ed, pair=1, position=pos+1)
                 print("Starting", name, ed, flush=True)
                 try:
+                    # An empty live gauge does not imply that the previous burst drained.
+                    if name in FRESH_BROKER:
+                        self.s = fresh_suite()
+                        row["fresh_broker"] = True
                     self.b.wait_live(0)
                     getattr(self, method)(row, *args)
                 except Exception as exc:
@@ -365,11 +373,17 @@ def main():
     check(meta["run"] == base["run"] and meta["cpu"] == base["cpu"] and
           all(meta["sources"][ed]["sha256"] == base["sources"][ed]["sha256"] for ed in EDITIONS),
           "Harness or executables changed")
-    with TemporaryDirectory() as home, Broker() as broker:
-        check(broker.image == base["image"], "Broker image changed")
+    with TemporaryDirectory() as home, ExitStack() as brokers:
+        def fresh_suite():
+            brokers.close()
+            broker = brokers.enter_context(Broker())
+            check(broker.image == base["image"], "Broker image changed")
+            return Suite(broker, "compare", home)
+
+        suite = fresh_suite()
         (OUT/"scenarios-env.json").write_text(json.dumps(dict(**meta, cases=CASES,
-            image=broker.image, max_packet="2MB"), indent=2) + "\n")
-        Extended(Suite(broker, "compare", home)).run()
+            image=suite.b.image, max_packet="2MB", fresh_per_edition=FRESH_BROKER), indent=2) + "\n")
+        Extended(suite).run(fresh_suite)
 
 
 if __name__ == "__main__":
