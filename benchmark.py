@@ -1,6 +1,7 @@
 """Run sequential pairs of MQTTX executables on one Linux host."""
 import csv
 import hashlib
+from http.client import HTTPException
 import json
 import os
 from pathlib import Path
@@ -22,9 +23,9 @@ EDITIONS = ("node", "rust")
 PAYLOAD = "x" * 256
 LIMIT = 10003
 CLIENTS = [100, 500, 1000, 5000, 10000]
-LOADS = [(100, 10), (100, 5), (100, 2), (100, 1), (200, 1), (500, 1)]
+LOADS = [(100, 10), (100, 5), (100, 2), (100, 1)]
 PROFILES = {
-    "pilot": dict(rounds=1, warmup=2, idle=5, publish=6, interval=1),
+    "pilot": dict(rounds=1, warmup=2, idle=5, publish=6, interval=5),
     "full": dict(rounds=5, warmup=10, idle=30, publish=60, interval=5),
 }
 CLOCK = os.sysconf("SC_CLK_TCK")
@@ -212,8 +213,8 @@ class Suite:
                     row = dict(params, edition=ed, pair=r+1, position=position+1)
                     try:
                         self.sample(row)
-                    except (RuntimeError, subprocess.TimeoutExpired, ProcessLookupError, FileNotFoundError) as err:
-                        row["error"] = str(err)
+                    except (RuntimeError, subprocess.TimeoutExpired, OSError, HTTPException) as err:
+                        row["error"] = f"{type(err).__name__}: {err}"
                     self.record(row)
                     time.sleep(.5)
         check(all("error" not in r for r in self.rows), "See failed rows in samples.jsonl")
@@ -227,7 +228,7 @@ def main(profile):
         for ed in EDITIONS:
             _, version = suite.oneshot(BINS / ed / "mqttx", ["--version"])
             meta["sources"][ed]["version"] = version.strip().splitlines()[0]
-        meta.update(profile=profile, config=suite.cfg, image=broker.image)
+        meta.update(profile=profile, config=suite.cfg, image=broker.image, clients=CLIENTS, loads=LOADS)
         (OUT / "environment.json").write_text(json.dumps(meta, indent=2) + "\n")
         print(json.dumps(meta), flush=True)
         try:

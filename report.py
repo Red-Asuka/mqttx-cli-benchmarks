@@ -66,11 +66,11 @@ def paired_lines(ax, entries, divisor):
 def startup(fig, box, items):
     ax = frame(fig, box, "Command time", "Median ms  /  lower is better", True)
     data = [next(r for r in items if r["case"] == case) for case in ("version", "pub")]
-    bars(ax, ["Version", "Pub Q1"], [[r[ed]["value"] for ed in EDITIONS] for r in data])
+    bars(ax, ["--version", "Pub QoS 1"], [[r[ed]["value"] for ed in EDITIONS] for r in data])
 
 
 def memory(fig, box, items):
-    ax = frame(fig, box, "Idle memory", "RSS in MiB  /  connected clients")
+    ax = frame(fig, box, "Idle memory", "RSS (MiB) by connected clients")
     data = [r for r in items if r["case"] == "idle"]
     paired_lines(ax, data, 1)
     ax.yaxis.set_major_formatter(StrMethodFormatter("{x:,.0f}"))
@@ -87,9 +87,8 @@ def throughput(fig, boxes, items):
     top = max([r[ed]["high"] / 1000 for r in loads for ed in EDITIONS] + [1])
     for q, box in enumerate(boxes):
         data = [r for r in loads if r["qos"] == q]
-        ax = frame(fig, box, f"Publish  /  QoS {q}", "Received k packets/s  /  target packets/s")
+        ax = frame(fig, box, f"Publish  /  QoS {q}", "Broker ingress (k/s) by target rate")
         paired_lines(ax, data, 1000)
-        ax.set_ylim(0, top*1.18)
         # The reference is clipped at the common scale so high targets don't flatten the curves.
         ax.plot(range(len(data)), [r["x"]/1000 for r in data], color="#8499A2", lw=1.5,
                 linestyle=(0, (4, 3)), zorder=1)

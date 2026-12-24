@@ -78,8 +78,8 @@ class Broker:
             return json.load(response)
 
     def live(self):
-        node, = self.get("nodes")
-        return node["live_connections"]
+        # Fetch the single-node gauge without a full node health query under load.
+        return self.get("stats?aggregate=true")["live_connections.count"]
 
     def wait_live(self, expected, process=None, timeout=20):
         end = time.monotonic() + timeout

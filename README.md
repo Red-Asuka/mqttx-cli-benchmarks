@@ -15,7 +15,7 @@ Open [Actions → MQTTX CLI benchmarks](https://github.com/Red-Asuka/mqttx-cli-b
 
 Use only trusted builds. Fetching verifies the GitHub digest of the release asset or CI archive and the supplied SHA256 of the unpacked CI binary. Each edition is staged as `mqttx`. The download step alone receives the read-only GitHub token. Neither CLI receives it.
 
-The [first pilot](https://github.com/Red-Asuka/mqttx-cli-benchmarks/actions/runs/51529884044) compares Node v1.14.1 and [Rust CI build 3916114f](https://github.com/emqx/MQTTX/actions/runs/51526130363/job/159241267856). GitHub expires CI artifacts. While that build is available, the equivalent dispatch is
+The [initial stress run](https://github.com/Red-Asuka/mqttx-cli-benchmarks/actions/runs/51529884044) compares Node v1.14.1 and [Rust CI build 3916114f](https://github.com/emqx/MQTTX/actions/runs/51526130363/job/159241267856). GitHub expires CI artifacts. While that build is available, a new pilot can use the same inputs
 
 ```sh
 gh workflow run benchmark.yml --repo Red-Asuka/mqttx-cli-benchmarks --ref main \
@@ -44,6 +44,10 @@ python3 -m venv .venv
 .venv/bin/python report.py path/to/extracted/results
 ```
 
+## Runner calibration
+
+The initial run also requested 200k and 500k packets/s. On its two-vCPU host, QoS 1 reached about 32k at a 100k target and the management API timed out at a 500k target. The 1 ms connection ramp also saw a peer reset on Rust at 8,981 of 10,000 clients. The comparison below uses the same 5 ms ramp and 100k ceiling for both editions. The initial run stays separate.
+
 ## Measurement protocol
 
 Both clients run sequentially in the same job against a single EMQX 6.3.3 instance. The first client alternates between successive workloads and between rounds. The harness checks that the previous client is disconnected, disables retries and verifies live connection counts around each measurement. CLI output goes to files. The paired summary excludes both sides when either sample fails, and the job reports a failure.
@@ -54,12 +58,12 @@ Both clients run sequentially in the same job against a single EMQX 6.3.3 instan
 | Warmup after all clients connect | 2 s | 10 s |
 | Idle RSS window | 5 s | 30 s |
 | Publish window | 6 s | 60 s |
-| Connection start interval for idle tests | 1 ms | 5 ms |
+| Connection start interval for idle tests | 5 ms | 5 ms |
 
 - **Correctness** runs first. Each edition sends exactly 10,003 messages across 16 publishers for each QoS. The CLI must exit successfully and confirm the total. Broker PUBLISH and applicable PUBACK or PUBCOMP deltas must agree.
 - **Command time** includes launch through exit for `--version` and for one QoS 1 publish. Each command gets five discarded runs and 50 measured fresh processes per edition. The report shows the median and nearest-rank p95 with warmed file caches.
 - **Memory** uses `bench conn` at 100, 500, 1,000, 5,000 and 10,000 simultaneous connections. The time series is sampled every 250 ms from Linux process RSS. The chart reports the median. Peak samples are kept in the raw rows.
-- **Publish** uses MQTT 5 over TCP, one 256-byte payload, a per-client topic, no retained messages, no subscribers and at most 16 in flight per client. The first four loads use 100 clients and 10, 5, 2 and 1 ms per send. The last two use 200 and 500 clients at 1 ms. Targets range from 10k to 500k messages/s.
+- **Publish** uses MQTT 5 over TCP, one 256-byte payload, a per-client topic, no retained messages, no subscribers and at most 16 in flight per client. All four loads use 100 clients and 10, 5, 2 and 1 ms per send. Targets range from 10k to 100k messages/s.
 - **Ingress** is the change in EMQX's `packets.publish.received` divided by monotonic elapsed time. This counts incoming packets. It cannot establish unique end-to-end deliveries. Receipt counters may straddle a timed window. Shutdown and final CLI logging are outside it.
 - **CPU** divides process user and system time across all threads by actual incoming packets in millions. Both rates must reach 95% of target and the faster must be at most 1.05 times the slower. The figure uses the 10k target for all three QoS levels. Unmatched rates remain in the throughput table. Host busy, steal time and broker CPU are recorded separately.
 
