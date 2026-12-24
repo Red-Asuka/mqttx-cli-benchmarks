@@ -1,0 +1,66 @@
+# MQTTX CLI benchmarks
+
+Compare packaged Node and Rust editions of MQTTX CLI on a single Linux x86-64 runner. Each job measures command latency, idle memory, broker ingress, CPU cost and executable size. EMQX runs locally with ephemeral ports bound to loopback.
+
+## Run a comparison
+
+Open [Actions → MQTTX CLI benchmarks](https://github.com/Red-Asuka/mqttx-cli-benchmarks/actions/workflows/benchmark.yml), choose **Run workflow** on `main`, then select the two builds and a profile.
+
+| Input | Example | How it works |
+| --- | --- | --- |
+| Node | `v1.14.1` | Downloads `mqttx-cli-linux-x64` from an emqx/MQTTX release. |
+| Rust release | `cli-rs-v0.1.0-preview-rs.1` | Uses `mqttx-cli-rs-linux-x64` once the release exists. |
+| Rust CI | `ci:<artifact ID>:<binary SHA256>` | Uses the individual Linux artifact from a trusted emqx/MQTTX workflow run. The digest covers the unzipped executable. |
+| Profile | `pilot` or `full` | Start with a pilot to review the curves and check for host saturation. |
+
+Use only trusted builds. Fetching verifies the GitHub digest of the release asset or CI archive and the supplied SHA256 of the unpacked CI binary. Each edition is staged as `mqttx`. The download step alone receives the read-only GitHub token. Neither CLI receives it.
+
+The [first pilot](https://github.com/Red-Asuka/mqttx-cli-benchmarks/actions/runs/51529884044) compares Node v1.14.1 and [Rust CI build 3916114f](https://github.com/emqx/MQTTX/actions/runs/51526130363/job/159241267856). GitHub expires CI artifacts. While that build is available, the equivalent dispatch is
+
+```sh
+gh workflow run benchmark.yml --repo Red-Asuka/mqttx-cli-benchmarks --ref main \
+  -f profile=pilot -f node=v1.14.1 \
+  -f rust=ci:17744740114:1dc670b8c212f378c22b49310f68700bdf52f7487672663353663f7b08abf46c
+```
+
+For a later CI build, find the artifact ID with `gh api repos/emqx/MQTTX/actions/runs/RUN_ID/artifacts`. Download the individual `mqttx-cli-rs-linux-x64` artifact from that trusted run and calculate the extracted file's SHA256. Record both the run and commit when sharing results.
+
+## Read the results
+
+The job summary shows packet checks, timings and rates. Download the run's `mqttx-benchmarks-*` artifact for the following outputs.
+
+| Files | Contents |
+| --- | --- |
+| `overview`, `startup`, `memory`, `throughput`, `cpu` | PNG and SVG charts for the whole run and individual comparisons |
+| `environment.json` | Sources, digests, image ID, runner, CPU, memory and test settings |
+| `samples.csv`, `samples.jsonl`, `*.log` | Individual observations, failed attempts, counter deltas and CLI logs |
+| `summary.md`, `summary.json` | Paired medians, ranges, matched CPU samples and excluded pairs |
+
+The workflow retains the artifact for 30 days. To render an extracted run again without rerunning MQTTX, point the report command at the folder containing `environment.json` and `samples.jsonl`.
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python report.py path/to/extracted/results
+```
+
+## Measurement protocol
+
+Both clients run sequentially in the same job against a single EMQX 6.3.3 instance. The first client alternates between successive workloads and between rounds. The harness checks that the previous client is disconnected, disables retries and verifies live connection counts around each measurement. CLI output goes to files. The paired summary excludes both sides when either sample fails, and the job reports a failure.
+
+| Setting | Pilot | Full |
+| --- | ---: | ---: |
+| Pairs per load | 1 | 5 |
+| Warmup after all clients connect | 2 s | 10 s |
+| Idle RSS window | 5 s | 30 s |
+| Publish window | 6 s | 60 s |
+| Connection start interval for idle tests | 1 ms | 5 ms |
+
+- **Correctness** runs first. Each edition sends exactly 10,003 messages across 16 publishers for each QoS. The CLI must exit successfully and confirm the total. Broker PUBLISH and applicable PUBACK or PUBCOMP deltas must agree.
+- **Command time** includes launch through exit for `--version` and for one QoS 1 publish. Each command gets five discarded runs and 50 measured fresh processes per edition. The report shows the median and nearest-rank p95 with warmed file caches.
+- **Memory** uses `bench conn` at 100, 500, 1,000, 5,000 and 10,000 simultaneous connections. The time series is sampled every 250 ms from Linux process RSS. The chart reports the median. Peak samples are kept in the raw rows.
+- **Publish** uses MQTT 5 over TCP, one 256-byte payload, a per-client topic, no retained messages, no subscribers and at most 16 in flight per client. The first four loads use 100 clients and 10, 5, 2 and 1 ms per send. The last two use 200 and 500 clients at 1 ms. Targets range from 10k to 500k messages/s.
+- **Ingress** is the change in EMQX's `packets.publish.received` divided by monotonic elapsed time. This counts incoming packets. It cannot establish unique end-to-end deliveries. Receipt counters may straddle a timed window. Shutdown and final CLI logging are outside it.
+- **CPU** divides process user and system time across all threads by actual incoming packets in millions. Both rates must reach 95% of target and the faster must be at most 1.05 times the slower. The figure uses the 10k target for all three QoS levels. Unmatched rates remain in the throughput table. Host busy, steal time and broker CPU are recorded separately.
+
+Read high-load results as observations of this single-host setup. A busy broker, scheduler, port limits or the shared runner may cap throughput. The pilot has one observation per load and serves as a rehearsal. Use the full profile with final binaries and inspect variation and failures before publishing a comparison. Numbers describe these CLI packages as a whole and cannot isolate the effect of FlowSDK or the underlying languages.
