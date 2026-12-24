@@ -1,16 +1,15 @@
 name: MQTTX CLI benchmarks
-run-name: ${{ inputs.profile }} · Node ${{ inputs.node }} vs Rust · ${{ github.run_number }}
+run-name: ${{ inputs.profile }} · Rust before and after · ${{ github.run_number }}
 
 on:
   workflow_dispatch:
     inputs:
-      node:
-        description: Node release tag in emqx/MQTTX
+      before:
+        description: Trusted baseline commit in emqx/MQTTX (full SHA)
         required: true
-        default: v1.14.1
         type: string
-      rust:
-        description: 'Rust release tag or ci:<artifact ID>:<binary SHA256>'
+      after:
+        description: Trusted candidate commit in emqx/MQTTX (full SHA)
         required: true
         type: string
       profile:
@@ -40,13 +39,31 @@ jobs:
           python3 -m venv .venv
           .venv/bin/python -m pip install -q -r requirements.txt
           .venv/bin/python -m unittest -v
-      - name: Download and verify both packages
+      - name: Check out the baseline
+        uses: actions/checkout@v6
+        with:
+          repository: emqx/MQTTX
+          ref: ${{ inputs.before }}
+          path: sources/before
+          persist-credentials: false
+          sparse-checkout: cli-rs
+      - name: Check out the candidate
+        uses: actions/checkout@v6
+        with:
+          repository: emqx/MQTTX
+          ref: ${{ inputs.after }}
+          path: sources/after
+          persist-credentials: false
+          sparse-checkout: cli-rs
+      - name: Build and identify the two Rust binaries
         env:
-          GH_TOKEN: ${{ github.token }}
-          NODE_TAG: ${{ inputs.node }}
-          RUST_SOURCE: ${{ inputs.rust }}
-        run: .venv/bin/python fetch.py "$NODE_TAG" "$RUST_SOURCE"
-      - name: Run Node and Rust sequentially against local EMQX
+          BEFORE: ${{ inputs.before }}
+          AFTER: ${{ inputs.after }}
+          RUSTUP_TOOLCHAIN: 1.94.0
+        run: |
+          rustup toolchain install "$RUSTUP_TOOLCHAIN" --profile minimal
+          .venv/bin/python build_pair.py "$BEFORE" "$AFTER"
+      - name: Run both builds sequentially against local EMQX
         env:
           PROFILE: ${{ inputs.profile }}
         run: .venv/bin/python benchmark.py "$PROFILE"

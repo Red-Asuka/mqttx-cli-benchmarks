@@ -12,8 +12,8 @@ from matplotlib.ticker import MaxNLocator, StrMethodFormatter
 from summary import aggregate, cpu_rows, markdown, EDITIONS
 
 INK, SUB, GRID, PAPER = "#142C40", "#4E6877", "#DAE5E9", "#FAFCFC"
-COLORS = {"node": "#00846B", "rust": "#D35A25"}
-MARKS = {"node": "o", "rust": "D"}
+COLORS = {"before": "#65788C", "after": "#00846B"}
+MARKS = {"before": "o", "after": "D"}
 plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 10, "text.color": INK,
                      "xtick.color": SUB, "ytick.color": SUB, "axes.labelcolor": SUB,
                      "svg.hashsalt": "mqttx", "svg.fonttype": "path"})
@@ -77,8 +77,8 @@ def memory(fig, box, items):
 
 
 def cpu(fig, box, items):
-    ax = frame(fig, box, "CLI CPU time", "CPU s / million  ·  10k target/s  ·  lower is better", True)
-    bars(ax, ["QoS 0", "QoS 1", "QoS 2"],
+    ax = frame(fig, box, "QoS 0 CPU time", "CPU s / million by target rate  ·  lower is better", True)
+    bars(ax, ["10k", "20k", "50k", "100k"],
          [[r[ed]["cpu"] for ed in EDITIONS] if r else [None, None] for r in cpu_rows(items)])
 
 
@@ -100,13 +100,13 @@ def draw(folder, meta, items, kind):
     wide = kind in ("overview", "throughput")
     fig = plt.figure(figsize=(15.4 if wide else 8.6, 9.4 if overview else 5.7), facecolor=PAPER)
     src = meta["sources"]
-    labels = [(ed.title() + "  " + src[ed]["version"].replace("mqttx ", "")) for ed in EDITIONS]
+    labels = [f"{ed.title()}  {src[ed]['commit'][:8]}" for ed in EDITIONS]
     handles = [Line2D([], [], color=COLORS[ed], lw=2.4, marker=MARKS[ed], label=labels[i])
                for i, ed in enumerate(EDITIONS)]
     if wide:
         handles.append(Line2D([], [], color="#8499A2", lw=1.5, ls="--", label="Target"))
     left = .05 if wide else .065
-    fig.text(left, .94 if overview else .91, "MQTTX  /  CLI BENCHMARKS", fontsize=15, weight="bold")
+    fig.text(left, .94 if overview else .91, "MQTTX  /  RUST CLI", fontsize=15, weight="bold")
     fig.text(1-left, .94 if overview else .91, meta["profile"].upper() + "    •    LINUX  x64",
              ha="right", fontsize=11, color=SUB, weight="bold")
     fig.legend(handles=handles, loc="center left", bbox_to_anchor=(left, .893 if overview else .83),
@@ -120,8 +120,9 @@ def draw(folder, meta, items, kind):
     else:
         {"startup": startup, "memory": memory, "cpu": cpu}[kind](fig, (.143, .19, .78, .454), items)
     cfg = meta["config"]
-    note = (f"EMQX 6.3.3  /  same host  ·  {meta['cpus']} vCPU  ·  {cfg['rounds']} load pair"
-            f"{'s' if cfg['rounds'] > 1 else ''}  ·  {cfg['idle']} s idle  ·  {cfg['publish']} s publish")
+    high = cfg.get("high_qos0_rounds", cfg["rounds"])
+    note = (f"EMQX 6.3.3  /  {meta['cpus']} vCPU  ·  {high} pairs at 50k & 100k QoS 0"
+            f"  ·  {cfg['idle']} s idle  ·  {cfg['publish']} s publish")
     fig.text(left, .045 if overview else .054, note, color=SUB, fontsize=9)
     if wide:
         fig.text(1-left, .045 if overview else .054, "MQTT 5  /  TCP  ·  256 B  ·  discrete load steps",

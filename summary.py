@@ -3,7 +3,7 @@ from collections import defaultdict
 import math
 from statistics import median
 
-EDITIONS = ("node", "rust")
+EDITIONS = ("before", "after")
 
 
 def case_key(r):
@@ -55,10 +55,10 @@ def aggregate(rows):
 
 
 def cpu_rows(items):
-    """Hold the target constant across QoS. Do not replace missing cells with other loads."""
-    return [next((r for r in items if r["case"] == "publish" and r["x"] == 10000
-                  and r["qos"] == q and r["matched"] and r["matched"] == r["n"]), None)
-            for q in range(3)]
+    """Show QoS 0 CPU cost only at matched actual rates."""
+    return [next((r for r in items if r["case"] == "publish" and r["x"] == target
+                  and r["qos"] == 0 and r["matched"]), None)
+            for target in (10000, 20000, 50000, 100000)]
 
 
 def markdown(meta, rows, items, skipped):
@@ -69,10 +69,10 @@ def markdown(meta, rows, items, skipped):
              f"{cfg['rounds']} planned pair(s) per load · {cfg['warmup']} s warmup · "
              f"{cfg['idle']} s idle · {cfg['publish']} s publish · MQTT 5 · TCP · 256 B · 16 in flight", ""]
     if meta["profile"] == "pilot":
-        lines += ["**Short pilot.** Throughput and RSS are single observations per edition and load.", ""]
+        lines += ["**Short pilot.** Three pairs at 50k and 100k for QoS 0, one pair at other loads.", ""]
     lines += ["| Source | Reported version | File size | SHA256 |", "|---|---|---:|---|"]
     for ed, src in meta["sources"].items():
-        lines.append(f"| [{ed.title()}]({src['source']}) | {src['version']} | "
+        lines.append(f"| [{ed.title()} {src['commit'][:8]}]({src['source']}) | {src['version']} | "
                      f"{src['size']/2**20:.2f} MiB | \x60{src['sha256']}\x60 |")
     lines += ["", "## Packet checks", "", "| CLI | QoS | CLI confirmed | PUBLISH | PUBACK | PUBCOMP |",
               "|---|---:|---|---:|---:|---:|"]
@@ -81,7 +81,7 @@ def markdown(meta, rows, items, skipped):
             lines.append(f"| {r['edition']} | {r['qos']} | {r['cli_confirmed']} | {r['received']} | "
                          f"{r['puback']} | {r['pubcomp']} |")
     lines += ["", "## Command time and idle RSS", "",
-              "| Case | Node | Rust | Pairs |", "|---|---:|---:|---:|"]
+              "| Case | Before | After | Pairs |", "|---|---:|---:|---:|"]
     for r in items:
         if r["case"] == "idle":
             label = f"{r['x']:,} connections (MiB)"
@@ -95,16 +95,16 @@ def markdown(meta, rows, items, skipped):
     lines += ["", "## Broker ingress", "",
               "Values show PUBLISH packets per second. CPU seconds per million use matched pairs only. "
               "Host busy includes both processes and VM steal time.", "",
-              "| QoS | Target | Node | Rust | Host busy N/R | CPU s/M N/R | Matched / pairs |",
+              "| QoS | Target | Before | After | Host busy B/A | CPU s/M B/A | Matched / pairs |",
               "|---:|---:|---:|---:|---:|---:|---:|"]
     for r in items:
         if r["case"] == "publish":
-            n, s = r["node"], r["rust"]
+            n, s = r["before"], r["after"]
             cpu = f"{n['cpu']:.2f} / {s['cpu']:.2f}" if r["matched"] else "—"
             lines.append(f"| {r['qos']} | {r['x']:,} | {n['value']:,.0f} | {s['value']:,.0f} | "
                          f"{n['busy']:.1f}% / {s['busy']:.1f}% | {cpu} | {r['matched']} / {r['n']} |")
     lines += ["", "CPU matching requires both rates ≥95% of target and a ratio ≤1.05. "
-              "The chart fixes the target at 10,000 packets/s. High host load can mask client limits.", "",
+              "The chart shows QoS 0 only. High host load can mask client limits.", "",
               f"Excluded pairs due to errors or missing samples: {len(skipped)}."]
     if skipped:
         lines.append(str(skipped))

@@ -16,16 +16,16 @@ from tempfile import TemporaryDirectory
 import time
 
 from broker import Broker, IMAGE, CONNECT, PUBLISH, ACK, COMP
+from summary import EDITIONS
 
 OUT = Path("results")
 BINS = Path("bin")
-EDITIONS = ("node", "rust")
 PAYLOAD = "x" * 256
 LIMIT = 10003
 CLIENTS = [100, 500, 1000, 5000, 10000]
 LOADS = [(100, 10), (100, 5), (100, 2), (100, 1)]
 PROFILES = {
-    "pilot": dict(rounds=1, warmup=2, idle=5, publish=6, interval=5),
+    "pilot": dict(rounds=1, high_qos0_rounds=3, warmup=2, idle=5, publish=6, interval=5),
     "full": dict(rounds=5, warmup=10, idle=30, publish=60, interval=5),
 }
 CLOCK = os.sysconf("SC_CLK_TCK")
@@ -82,7 +82,7 @@ def info():
     for edition in EDITIONS:
         binary = BINS / edition / "mqttx"
         check(hashlib.sha256(binary.read_bytes()).hexdigest() == sources[edition]["sha256"],
-              "Binary changed after download")
+              "Binary changed after staging")
     return dict(sources=sources, broker=IMAGE, cpus=len(os.sched_getaffinity(0)),
                 cpu=next(s.split(":", 1)[1].strip() for s in Path("/proc/cpuinfo").read_text().splitlines()
                          if s.startswith("model name")),
@@ -207,8 +207,10 @@ class Suite:
         scenarios = [dict(case="idle", clients=c) for c in CLIENTS]
         scenarios += [dict(case="publish", qos=q, clients=c, interval_ms=ms, target=c * 1000 // ms)
                       for q in range(3) for c, ms in LOADS]
-        for r in range(self.cfg["rounds"]):
+        for r in range(self.cfg.get("high_qos0_rounds", self.cfg["rounds"])):
             for j, params in enumerate(scenarios):
+                if r >= self.cfg["rounds"] and not (params.get("qos") == 0 and params["target"] >= 50000):
+                    continue
                 for position, ed in enumerate(EDITIONS[::(-1 if (r+j) % 2 else 1)]):
                     row = dict(params, edition=ed, pair=r+1, position=position+1)
                     try:

@@ -1,5 +1,13 @@
 # MQTTX CLI benchmarks
 
+**Rust comparison branch.** Run `benchmark.yml` on `bench/rust-cli-comparison` with two trusted
+full emqx/MQTTX commit IDs in `before` and `after`. The job builds both with Rust 1.94.0 and
+the locked release profile on one runner. Pilot repeats QoS 0 at 50k and 100k three times,
+alternating order. The CPU chart displays matched QoS 0 samples across rates. See the summary
+for all QoS levels and the number of matched pairs.
+
+The Node and Rust release comparison below runs on [main](https://github.com/Red-Asuka/mqttx-cli-benchmarks/tree/main).
+
 Compare packaged Node and Rust editions of MQTTX CLI on a single Linux x86-64 runner. Each job measures command latency, idle memory, broker ingress, CPU cost and executable size. EMQX runs locally with ephemeral ports bound to loopback.
 
 ## First complete pilot
