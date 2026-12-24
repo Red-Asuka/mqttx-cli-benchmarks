@@ -1,0 +1,248 @@
+{"case": "check", "edition": "before", "qos": 0, "received": 10003, "puback": 0, "pubcomp": 0, "cli_confirmed": true}
+{"case": "check", "edition": "after", "qos": 0, "received": 10003, "puback": 0, "pubcomp": 0, "cli_confirmed": true}
+{"case": "check", "edition": "before", "qos": 1, "received": 10003, "puback": 10003, "pubcomp": 0, "cli_confirmed": true}
+{"case": "check", "edition": "after", "qos": 1, "received": 10003, "puback": 10003, "pubcomp": 0, "cli_confirmed": true}
+{"case": "check", "edition": "before", "qos": 2, "received": 10003, "puback": 0, "pubcomp": 10003, "cli_confirmed": true}
+{"case": "check", "edition": "after", "qos": 2, "received": 10003, "puback": 0, "pubcomp": 10003, "cli_confirmed": true}
+{"case": "version", "edition": "before", "pair": 1, "ms": 2.225909000003412}
+{"case": "version", "edition": "after", "pair": 1, "ms": 2.2217339999883734}
+{"case": "version", "edition": "after", "pair": 2, "ms": 2.2154440000008435}
+{"case": "version", "edition": "before", "pair": 2, "ms": 2.204927999997608}
+{"case": "version", "edition": "before", "pair": 3, "ms": 1.1441420000153357}
+{"case": "version", "edition": "after", "pair": 3, "ms": 2.1770559999936268}
+{"case": "version", "edition": "after", "pair": 4, "ms": 1.135399000020243}
+{"case": "version", "edition": "before", "pair": 4, "ms": 2.1786879999865505}
+{"case": "version", "edition": "before", "pair": 5, "ms": 2.1979079999994156}
+{"case": "version", "edition": "after", "pair": 5, "ms": 2.235563999988699}
+{"case": "version", "edition": "after", "pair": 6, "ms": 2.179388999991261}
+{"case": "version", "edition": "before", "pair": 6, "ms": 2.1890239999891037}
+{"case": "version", "edition": "before", "pair": 7, "ms": 2.202194000005875}
+{"case": "version", "edition": "after", "pair": 7, "ms": 2.1990400000220234}
+{"case": "version", "edition": "after", "pair": 8, "ms": 2.2114680000129283}
+{"case": "version", "edition": "before", "pair": 8, "ms": 2.218768999995291}
+{"case": "version", "edition": "before", "pair": 9, "ms": 2.1996299999784696}
+{"case": "version", "edition": "after", "pair": 9, "ms": 2.197727999998733}
+{"case": "version", "edition": "after", "pair": 10, "ms": 2.211077999987765}
+{"case": "version", "edition": "before", "pair": 10, "ms": 2.2027649999927235}
+{"case": "version", "edition": "before", "pair": 11, "ms": 2.170787000011387}
+{"case": "version", "edition": "after", "pair": 11, "ms": 2.177375999991682}
+{"case": "version", "edition": "after", "pair": 12, "ms": 1.1017180000010285}
+{"case": "version", "edition": "before", "pair": 12, "ms": 1.1009060000048976}
+{"case": "version", "edition": "before", "pair": 13, "ms": 2.187612000000172}
+{"case": "version", "edition": "after", "pair": 13, "ms": 1.109889000019848}
+{"case": "version", "edition": "after", "pair": 14, "ms": 2.195473999989872}
+{"case": "version", "edition": "before", "pair": 14, "ms": 2.1783480000010513}
+{"case": "version", "edition": "before", "pair": 15, "ms": 1.1278469999922436}
+{"case": "version", "edition": "after", "pair": 15, "ms": 1.1412880000136738}
+{"case": "version", "edition": "after", "pair": 16, "ms": 2.196376000000555}
+{"case": "version", "edition": "before", "pair": 16, "ms": 2.1845269999971606}
+{"case": "version", "edition": "before", "pair": 17, "ms": 2.21015600001806}
+{"case": "version", "edition": "after", "pair": 17, "ms": 1.1424289999979464}
+{"case": "version", "edition": "after", "pair": 18, "ms": 2.2041169999909016}
+{"case": "version", "edition": "before", "pair": 18, "ms": 2.2019130000217046}
+{"case": "version", "edition": "before", "pair": 19, "ms": 2.191358000004584}
+{"case": "version", "edition": "after", "pair": 19, "ms": 1.1525849999998172}
+{"case": "version", "edition": "after", "pair": 20, "ms": 1.1548390000086783}
+{"case": "version", "edition": "before", "pair": 20, "ms": 1.1251230000084433}
+{"case": "version", "edition": "before", "pair": 21, "ms": 2.210376000022052}
+{"case": "version", "edition": "after", "pair": 21, "ms": 2.201252999981307}
+{"case": "version", "edition": "after", "pair": 22, "ms": 1.1471669999991718}
+{"case": "version", "edition": "before", "pair": 22, "ms": 2.184456999998474}
+{"case": "version", "edition": "before", "pair": 23, "ms": 1.1044419999848287}
+{"case": "version", "edition": "after", "pair": 23, "ms": 1.096759999995811}
+{"case": "version", "edition": "after", "pair": 24, "ms": 2.1797800000058487}
+{"case": "version", "edition": "before", "pair": 24, "ms": 1.1141259999760678}
+{"case": "version", "edition": "before", "pair": 25, "ms": 1.1256839999873591}
+{"case": "version", "edition": "after", "pair": 25, "ms": 2.1876419999955488}
+{"case": "version", "edition": "after", "pair": 26, "ms": 2.178356999991138}
+{"case": "version", "edition": "before", "pair": 26, "ms": 1.1495699999954923}
+{"case": "version", "edition": "before", "pair": 27, "ms": 1.1229810000088492}
+{"case": "version", "edition": "after", "pair": 27, "ms": 2.169364999986101}
+{"case": "version", "edition": "after", "pair": 28, "ms": 1.1203360000138218}
+{"case": "version", "edition": "before", "pair": 28, "ms": 2.1657789999949273}
+{"case": "version", "edition": "before", "pair": 29, "ms": 2.185577999995303}
+{"case": "version", "edition": "after", "pair": 29, "ms": 1.1339169999757814}
+{"case": "version", "edition": "after", "pair": 30, "ms": 2.1668500000089352}
+{"case": "version", "edition": "before", "pair": 30, "ms": 2.1760440000093695}
+{"case": "version", "edition": "before", "pair": 31, "ms": 2.2857700000145087}
+{"case": "version", "edition": "after", "pair": 31, "ms": 2.182765000014797}
+{"case": "version", "edition": "after", "pair": 32, "ms": 2.18726200000674}
+{"case": "version", "edition": "before", "pair": 32, "ms": 1.1043420000191873}
+{"case": "version", "edition": "before", "pair": 33, "ms": 1.1261839999860968}
+{"case": "version", "edition": "after", "pair": 33, "ms": 1.1091389999933199}
+{"case": "version", "edition": "after", "pair": 34, "ms": 2.187362000000803}
+{"case": "version", "edition": "before", "pair": 34, "ms": 2.18257499997776}
+{"case": "version", "edition": "before", "pair": 35, "ms": 2.2060000000010405}
+{"case": "version", "edition": "after", "pair": 35, "ms": 2.200450999993109}
+{"case": "version", "edition": "after", "pair": 36, "ms": 2.184988000010435}
+{"case": "version", "edition": "before", "pair": 36, "ms": 2.200321000003669}
+{"case": "version", "edition": "before", "pair": 37, "ms": 2.300644000001739}
+{"case": "version", "edition": "after", "pair": 37, "ms": 1.1317120000171599}
+{"case": "version", "edition": "after", "pair": 38, "ms": 2.2060299999964172}
+{"case": "version", "edition": "before", "pair": 38, "ms": 2.186239999986128}
+{"case": "version", "edition": "before", "pair": 39, "ms": 2.193180000006123}
+{"case": "version", "edition": "after", "pair": 39, "ms": 2.179750000010472}
+{"case": "version", "edition": "after", "pair": 40, "ms": 2.193060000024616}
+{"case": "version", "edition": "before", "pair": 40, "ms": 2.1873320000054264}
+{"case": "version", "edition": "before", "pair": 41, "ms": 2.2138010000105623}
+{"case": "version", "edition": "after", "pair": 41, "ms": 1.1540980000006584}
+{"case": "version", "edition": "after", "pair": 42, "ms": 1.1211070000172185}
+{"case": "version", "edition": "before", "pair": 42, "ms": 2.1719579999910366}
+{"case": "version", "edition": "before", "pair": 43, "ms": 1.1143069999945965}
+{"case": "version", "edition": "after", "pair": 43, "ms": 1.0941059999822755}
+{"case": "version", "edition": "after", "pair": 44, "ms": 1.0972110000011526}
+{"case": "version", "edition": "before", "pair": 44, "ms": 1.118453000003683}
+{"case": "version", "edition": "before", "pair": 45, "ms": 1.1097299999960342}
+{"case": "version", "edition": "after", "pair": 45, "ms": 2.190485999989278}
+{"case": "version", "edition": "after", "pair": 46, "ms": 2.1783679999884953}
+{"case": "version", "edition": "before", "pair": 46, "ms": 2.1670010000036655}
+{"case": "version", "edition": "before", "pair": 47, "ms": 2.17275899998981}
+{"case": "version", "edition": "after", "pair": 47, "ms": 2.1628639999846655}
+{"case": "version", "edition": "after", "pair": 48, "ms": 2.42328800001701}
+{"case": "version", "edition": "before", "pair": 48, "ms": 2.1734299999991435}
+{"case": "version", "edition": "before", "pair": 49, "ms": 1.1221290000094086}
+{"case": "version", "edition": "after", "pair": 49, "ms": 2.1914970000125322}
+{"case": "version", "edition": "after", "pair": 50, "ms": 2.2311269999875094}
+{"case": "version", "edition": "before", "pair": 50, "ms": 2.1768750000035197}
+{"case": "pub", "edition": "before", "pair": 1, "ms": 1.9872990000067148}
+{"case": "pub", "edition": "after", "pair": 1, "ms": 1.964004000001296}
+{"case": "pub", "edition": "after", "pair": 2, "ms": 1.9486500000027718}
+{"case": "pub", "edition": "before", "pair": 2, "ms": 1.9503729999996722}
+{"case": "pub", "edition": "before", "pair": 3, "ms": 1.9843829999786067}
+{"case": "pub", "edition": "after", "pair": 3, "ms": 3.0159560000129204}
+{"case": "pub", "edition": "after", "pair": 4, "ms": 2.0476790000145684}
+{"case": "pub", "edition": "before", "pair": 4, "ms": 1.9504640000036488}
+{"case": "pub", "edition": "before", "pair": 5, "ms": 3.1069320000085554}
+{"case": "pub", "edition": "after", "pair": 5, "ms": 2.0289109999964694}
+{"case": "pub", "edition": "after", "pair": 6, "ms": 2.021861999992325}
+{"case": "pub", "edition": "before", "pair": 6, "ms": 1.9552100000055361}
+{"case": "pub", "edition": "before", "pair": 7, "ms": 1.9087590000026466}
+{"case": "pub", "edition": "after", "pair": 7, "ms": 1.9410189999859995}
+{"case": "pub", "edition": "after", "pair": 8, "ms": 2.0478100000218546}
+{"case": "pub", "edition": "before", "pair": 8, "ms": 2.011554999995724}
+{"case": "pub", "edition": "before", "pair": 9, "ms": 2.323668000002499}
+{"case": "pub", "edition": "after", "pair": 9, "ms": 2.024395000006507}
+{"case": "pub", "edition": "after", "pair": 10, "ms": 2.026938999989625}
+{"case": "pub", "edition": "before", "pair": 10, "ms": 2.0080390000032367}
+{"case": "pub", "edition": "before", "pair": 11, "ms": 2.060048999993569}
+{"case": "pub", "edition": "after", "pair": 11, "ms": 3.1066530000032344}
+{"case": "pub", "edition": "after", "pair": 12, "ms": 2.0138980000012907}
+{"case": "pub", "edition": "before", "pair": 12, "ms": 2.1259480000139774}
+{"case": "pub", "edition": "before", "pair": 13, "ms": 2.0774249999817584}
+{"case": "pub", "edition": "after", "pair": 13, "ms": 3.1028770000034456}
+{"case": "pub", "edition": "after", "pair": 14, "ms": 3.062194999984058}
+{"case": "pub", "edition": "before", "pair": 14, "ms": 1.987900000017362}
+{"case": "pub", "edition": "before", "pair": 15, "ms": 2.020930000014687}
+{"case": "pub", "edition": "after", "pair": 15, "ms": 2.1261890000232597}
+{"case": "pub", "edition": "after", "pair": 16, "ms": 3.0156649999923957}
+{"case": "pub", "edition": "before", "pair": 16, "ms": 2.1470609999880708}
+{"case": "pub", "edition": "before", "pair": 17, "ms": 2.125457999994751}
+{"case": "pub", "edition": "after", "pair": 17, "ms": 2.0792480000011437}
+{"case": "pub", "edition": "after", "pair": 18, "ms": 2.0862179999880937}
+{"case": "pub", "edition": "before", "pair": 18, "ms": 2.015731000000187}
+{"case": "pub", "edition": "before", "pair": 19, "ms": 1.9895309999924393}
+{"case": "pub", "edition": "after", "pair": 19, "ms": 3.047984000005499}
+{"case": "pub", "edition": "after", "pair": 20, "ms": 2.0286319999911484}
+{"case": "pub", "edition": "before", "pair": 20, "ms": 2.072848000011618}
+{"case": "pub", "edition": "before", "pair": 21, "ms": 2.15132599998924}
+{"case": "pub", "edition": "after", "pair": 21, "ms": 3.226234999999633}
+{"case": "pub", "edition": "after", "pair": 22, "ms": 2.014680000002045}
+{"case": "pub", "edition": "before", "pair": 22, "ms": 2.133869999994431}
+{"case": "pub", "edition": "before", "pair": 23, "ms": 2.1030230000178562}
+{"case": "pub", "edition": "after", "pair": 23, "ms": 2.116395000001603}
+{"case": "pub", "edition": "after", "pair": 24, "ms": 2.0986260000199763}
+{"case": "pub", "edition": "before", "pair": 24, "ms": 3.1203540000035446}
+{"case": "pub", "edition": "before", "pair": 25, "ms": 2.053409000012607}
+{"case": "pub", "edition": "after", "pair": 25, "ms": 2.077455000005557}
+{"case": "pub", "edition": "after", "pair": 26, "ms": 2.046877999987373}
+{"case": "pub", "edition": "before", "pair": 26, "ms": 2.0469289999880402}
+{"case": "pub", "edition": "before", "pair": 27, "ms": 2.0495320000009087}
+{"case": "pub", "edition": "after", "pair": 27, "ms": 2.0229630000017096}
+{"case": "pub", "edition": "after", "pair": 28, "ms": 2.0701740000106383}
+{"case": "pub", "edition": "before", "pair": 28, "ms": 2.0179159999997864}
+{"case": "pub", "edition": "before", "pair": 29, "ms": 1.9006969999963985}
+{"case": "pub", "edition": "after", "pair": 29, "ms": 2.1158029999810424}
+{"case": "pub", "edition": "after", "pair": 30, "ms": 3.052983000003451}
+{"case": "pub", "edition": "before", "pair": 30, "ms": 1.9873880000034205}
+{"case": "pub", "edition": "before", "pair": 31, "ms": 2.021458999990955}
+{"case": "pub", "edition": "after", "pair": 31, "ms": 1.9814999999994143}
+{"case": "pub", "edition": "after", "pair": 32, "ms": 2.082682999997587}
+{"case": "pub", "edition": "before", "pair": 32, "ms": 2.0192469999926743}
+{"case": "pub", "edition": "before", "pair": 33, "ms": 2.08208199998694}
+{"case": "pub", "edition": "after", "pair": 33, "ms": 1.9418910000013057}
+{"case": "pub", "edition": "after", "pair": 34, "ms": 2.0537800000113293}
+{"case": "pub", "edition": "before", "pair": 34, "ms": 1.995319999991807}
+{"case": "pub", "edition": "before", "pair": 35, "ms": 1.9677989999991041}
+{"case": "pub", "edition": "after", "pair": 35, "ms": 1.979888999983359}
+{"case": "pub", "edition": "after", "pair": 36, "ms": 1.9701110000198696}
+{"case": "pub", "edition": "before", "pair": 36, "ms": 2.074480999993966}
+{"case": "pub", "edition": "before", "pair": 37, "ms": 1.9655260000206454}
+{"case": "pub", "edition": "after", "pair": 37, "ms": 3.187153999988368}
+{"case": "pub", "edition": "after", "pair": 38, "ms": 2.044354999981124}
+{"case": "pub", "edition": "before", "pair": 38, "ms": 2.147441999994726}
+{"case": "pub", "edition": "before", "pair": 39, "ms": 2.189103999995723}
+{"case": "pub", "edition": "after", "pair": 39, "ms": 2.1460899999965477}
+{"case": "pub", "edition": "after", "pair": 40, "ms": 3.1574289999980465}
+{"case": "pub", "edition": "before", "pair": 40, "ms": 2.0422919999987244}
+{"case": "pub", "edition": "before", "pair": 41, "ms": 2.0050159999982498}
+{"case": "pub", "edition": "after", "pair": 41, "ms": 1.9682790000103978}
+{"case": "pub", "edition": "after", "pair": 42, "ms": 2.0021820000124535}
+{"case": "pub", "edition": "before", "pair": 42, "ms": 2.0056160000194723}
+{"case": "pub", "edition": "before", "pair": 43, "ms": 2.0040929999822765}
+{"case": "pub", "edition": "after", "pair": 43, "ms": 2.081742000001441}
+{"case": "pub", "edition": "after", "pair": 44, "ms": 2.000527999996393}
+{"case": "pub", "edition": "before", "pair": 44, "ms": 2.044845999989775}
+{"case": "pub", "edition": "before", "pair": 45, "ms": 2.0221099999844228}
+{"case": "pub", "edition": "after", "pair": 45, "ms": 1.95799399998009}
+{"case": "pub", "edition": "after", "pair": 46, "ms": 2.096846000000596}
+{"case": "pub", "edition": "before", "pair": 46, "ms": 3.0383090000043467}
+{"case": "pub", "edition": "before", "pair": 47, "ms": 1.9118330000083006}
+{"case": "pub", "edition": "after", "pair": 47, "ms": 3.0794719999960307}
+{"case": "pub", "edition": "after", "pair": 48, "ms": 3.0657319999818355}
+{"case": "pub", "edition": "before", "pair": 48, "ms": 2.084174999993138}
+{"case": "pub", "edition": "before", "pair": 49, "ms": 1.9921249999867996}
+{"case": "pub", "edition": "after", "pair": 49, "ms": 2.0310350000158905}
+{"case": "pub", "edition": "after", "pair": 50, "ms": 2.111476999999695}
+{"case": "pub", "edition": "before", "pair": 50, "ms": 2.1006509999779155}
+{"case": "idle", "clients": 100, "edition": "before", "pair": 1, "position": 1, "log": "idle-1-before-100--.log", "seconds": 5.002624738999998, "received": 0, "puback": 0, "pubcomp": 0, "connects": 0, "rate": 0.0, "cpu_seconds": 0.0, "broker_cores": 0.002545263869331175, "busy_pct": 1.0030090270812475, "steal_pct": 0.0, "max_scrape_ms": 2.0566629999905217, "rss_mib": 7.97265625, "peak_mib": 7.97265625, "exit": 130}
+{"case": "idle", "clients": 100, "edition": "after", "pair": 1, "position": 2, "log": "idle-1-after-100--.log", "seconds": 5.001878155500009, "received": 0, "puback": 0, "pubcomp": 0, "connects": 0, "rate": 0.0, "cpu_seconds": 0.0, "broker_cores": 0.002562637393697121, "busy_pct": 0.9018036072144242, "steal_pct": 0.0, "max_scrape_ms": 1.7255319999947005, "rss_mib": 7.45703125, "peak_mib": 7.45703125, "exit": 130}
+{"case": "idle", "clients": 500, "edition": "after", "pair": 1, "position": 1, "log": "idle-1-after-500--.log", "seconds": 5.001934231500002, "received": 0, "puback": 0, "pubcomp": 0, "connects": 0, "rate": 0.0, "cpu_seconds": 0.0, "broker_cores": 0.003373095130629033, "busy_pct": 0.8024072216649913, "steal_pct": 0.0, "max_scrape_ms": 1.8586340000013024, "rss_mib": 18.7578125, "peak_mib": 18.7578125, "exit": 130}
+{"case": "idle", "clients": 500, "edition": "before", "pair": 1, "position": 2, "log": "idle-1-before-500--.log", "seconds": 5.001870068500011, "received": 0, "puback": 0, "pubcomp": 0, "connects": 0, "rate": 0.0, "cpu_seconds": 0.0, "broker_cores": 0.0035698648216492108, "busy_pct": 0.8024072216649913, "steal_pct": 0.0, "max_scrape_ms": 1.66849699999716, "rss_mib": 20.2578125, "peak_mib": 20.2578125, "exit": 130}
+{"case": "idle", "clients": 1000, "edition": "before", "pair": 1, "position": 1, "log": "idle-1-before-1000--.log", "seconds": 5.001929519499981, "received": 0, "puback": 0, "pubcomp": 0, "connects": 0, "rate": 0.0, "cpu_seconds": 0.0, "broker_cores": 0.004272751128675631, "busy_pct": 0.8032128514056214, "steal_pct": 0.0, "max_scrape_ms": 1.7511509999792452, "rss_mib": 36.05078125, "peak_mib": 36.05078125, "exit": 130}
+{"case": "idle", "clients": 1000, "edition": "after", "pair": 1, "position": 2, "log": "idle-1-after-1000--.log", "seconds": 5.001772797000001, "received": 0, "puback": 0, "pubcomp": 0, "connects": 0, "rate": 0.0, "cpu_seconds": 0.0, "broker_cores": 0.004471614547029151, "busy_pct": 0.7028112449799173, "steal_pct": 0.0, "max_scrape_ms": 1.626211999990801, "rss_mib": 33.01953125, "peak_mib": 33.01953125, "exit": 130}
+{"case": "idle", "clients": 5000, "edition": "after", "pair": 1, "position": 1, "log": "idle-1-after-5000--.log", "seconds": 5.001974306000079, "received": 0, "puback": 0, "pubcomp": 0, "connects": 0, "rate": 0.0, "cpu_seconds": 0.020000000000000018, "broker_cores": 0.009283134450390938, "busy_pct": 1.5120967741935498, "steal_pct": 0.0, "max_scrape_ms": 1.8922950000046512, "rss_mib": 147.078125, "peak_mib": 147.078125, "exit": 130}
+{"case": "idle", "clients": 5000, "edition": "before", "pair": 1, "position": 2, "log": "idle-1-before-5000--.log", "seconds": 5.001925140000026, "received": 0, "puback": 0, "pubcomp": 0, "connects": 0, "rate": 0.0, "cpu_seconds": 0.019999999999999907, "broker_cores": 0.009110692128430912, "busy_pct": 1.5120967741935498, "steal_pct": 0.0, "max_scrape_ms": 1.7901800000004187, "rss_mib": 160.8828125, "peak_mib": 160.8828125, "exit": 130}
+{"case": "idle", "clients": 10000, "edition": "before", "pair": 1, "position": 1, "log": "idle-1-before-10000--.log", "seconds": 5.001937745000021, "received": 0, "puback": 0, "pubcomp": 0, "connects": 0, "rate": 0.0, "cpu_seconds": 0.040000000000000036, "broker_cores": 0.017023202674826043, "busy_pct": 2.429149797570851, "steal_pct": 0.0, "max_scrape_ms": 1.7164380000167512, "rss_mib": 316.35546875, "peak_mib": 316.35546875, "exit": 130}
+{"case": "idle", "clients": 10000, "edition": "after", "pair": 1, "position": 2, "log": "idle-1-after-10000--.log", "seconds": 5.002106890500045, "received": 0, "puback": 0, "pubcomp": 0, "connects": 0, "rate": 0.0, "cpu_seconds": 0.030000000000000027, "broker_cores": 0.017323500256376332, "busy_pct": 2.426693629929222, "steal_pct": 0.0, "max_scrape_ms": 1.7594340000073316, "rss_mib": 289.4609375, "peak_mib": 289.4609375, "exit": 130}
+{"case": "publish", "qos": 0, "clients": 100, "interval_ms": 10, "target": 10000, "edition": "after", "pair": 1, "position": 1, "log": "publish-1-after-100-0-10.log", "seconds": 6.002569485500032, "received": 60027, "puback": 0, "pubcomp": 0, "connects": 0, "rate": 10000.21743105229, "cpu_seconds": 0.96, "broker_cores": 0.15517904494901585, "busy_pct": 24.680851063829788, "steal_pct": 0.0, "max_scrape_ms": 2.3019449999992503, "rss_mib": 9.06640625, "peak_mib": 9.06640625, "cpu_per_million": 15.992803238542656, "exit": 130}
+{"case": "publish", "qos": 0, "clients": 100, "interval_ms": 10, "target": 10000, "edition": "before", "pair": 1, "position": 2, "log": "publish-1-before-100-0-10.log", "seconds": 6.002462562000005, "received": 60033, "puback": 0, "pubcomp": 0, "connects": 0, "rate": 10001.39515738973, "cpu_seconds": 0.9099999999999999, "broker_cores": 0.14727422134982024, "busy_pct": 19.713261648745515, "steal_pct": 0.0, "max_scrape_ms": 2.049625999973159, "rss_mib": 9.21484375, "peak_mib": 9.21484375, "cpu_per_million": 15.158329585394698, "exit": 130}
+{"case": "publish", "qos": 0, "clients": 100, "interval_ms": 5, "target": 20000, "edition": "before", "pair": 1, "position": 1, "log": "publish-1-before-100-0-5.log", "seconds": 6.00239175050001, "received": 119874, "puback": 0, "pubcomp": 0, "connects": 0, "rate": 19971.03904289724, "cpu_seconds": 1.56, "broker_cores": 0.25830586613591916, "busy_pct": 33.52219074598678, "steal_pct": 0.0, "max_scrape_ms": 1.8100199999935285, "rss_mib": 9.484375, "peak_mib": 9.484375, "cpu_per_million": 13.013664347564943, "exit": 130}
+{"case": "publish", "qos": 0, "clients": 100, "interval_ms": 5, "target": 20000, "edition": "after", "pair": 1, "position": 2, "log": "publish-1-after-100-0-5.log", "seconds": 6.002548405500022, "received": 119755, "puback": 0, "pubcomp": 0, "connects": 0, "rate": 19950.692924070507, "cpu_seconds": 1.5, "broker_cores": 0.244392031667056, "busy_pct": 44.18604651162791, "steal_pct": 0.0, "max_scrape_ms": 2.0642880000423247, "rss_mib": 9.33984375, "peak_mib": 9.33984375, "cpu_per_million": 12.525573044966807, "exit": 130}
+{"case": "publish", "qos": 0, "clients": 100, "interval_ms": 2, "target": 50000, "edition": "after", "pair": 1, "position": 1, "log": "publish-1-after-100-0-2.log", "seconds": 6.003762300000005, "received": 299953, "puback": 0, "pubcomp": 0, "connects": 0, "rate": 49960.838722745524, "cpu_seconds": 3.01, "broker_cores": 0.5368596954612934, "busy_pct": 75.82222222222222, "steal_pct": 0.0, "max_scrape_ms": 3.632379000009678, "rss_mib": 9.33203125, "peak_mib": 9.33203125, "cpu_per_million": 10.034905468523402, "exit": 130}
+{"case": "publish", "qos": 0, "clients": 100, "interval_ms": 2, "target": 50000, "edition": "before", "pair": 1, "position": 2, "log": "publish-1-before-100-0-2.log", "seconds": 6.011319737000008, "received": 293373, "puback": 0, "pubcomp": 0, "connects": 0, "rate": 48803.42634151912, "cpu_seconds": 3.8299999999999996, "broker_cores": 0.6394125031050558, "busy_pct": 92.13675213675214, "steal_pct": 0.0, "max_scrape_ms": 10.022078000019974, "rss_mib": 9.3671875, "peak_mib": 9.3671875, "cpu_per_million": 13.055052782635073, "exit": 130}
+{"case": "publish", "qos": 0, "clients": 100, "interval_ms": 1, "target": 100000, "edition": "before", "pair": 1, "position": 1, "log": "publish-1-before-100-0-1.log", "seconds": 6.008205680000003, "received": 523623, "puback": 0, "pubcomp": 0, "connects": 0, "rate": 87151.31070546168, "cpu_seconds": 4.81, "broker_cores": 0.6434924511439164, "busy_pct": 98.8313856427379, "steal_pct": 0.0, "max_scrape_ms": 10.873404000051323, "rss_mib": 9.7421875, "peak_mib": 9.7421875, "cpu_per_million": 9.185998323221096, "exit": 130}
+{"case": "publish", "qos": 0, "clients": 100, "interval_ms": 1, "target": 100000, "edition": "after", "pair": 1, "position": 2, "log": "publish-1-after-100-0-1.log", "seconds": 6.006344224000031, "received": 551197, "puback": 0, "pubcomp": 0, "connects": 0, "rate": 91769.13267766738, "cpu_seconds": 4.869999999999999, "broker_cores": 0.6532880656957799, "busy_pct": 98.57502095557417, "steal_pct": 0.0, "max_scrape_ms": 6.579980999958934, "rss_mib": 9.45703125, "peak_mib": 9.45703125, "cpu_per_million": 8.83531659279713, "exit": 130}
+{"case": "publish", "qos": 1, "clients": 100, "interval_ms": 10, "target": 10000, "edition": "after", "pair": 1, "position": 1, "log": "publish-1-after-100-1-10.log", "seconds": 6.002348052000002, "received": 60032, "puback": 60032, "pubcomp": 0, "connects": 0, "rate": 10001.419357878978, "cpu_seconds": 0.99, "broker_cores": 0.2637556146835722, "busy_pct": 32.9225352112676, "steal_pct": 0.0, "max_scrape_ms": 2.2370369999862305, "rss_mib": 9.140625, "peak_mib": 9.140625, "cpu_per_million": 16.491204690831555, "exit": 130}
+{"case": "publish", "qos": 1, "clients": 100, "interval_ms": 10, "target": 10000, "edition": "before", "pair": 1, "position": 2, "log": "publish-1-before-100-1-10.log", "seconds": 6.002746885999954, "received": 60039, "puback": 60039, "pubcomp": 0, "connects": 0, "rate": 10001.92097721584, "cpu_seconds": 1.0, "broker_cores": 0.2447137998482004, "busy_pct": 33.24786324786325, "steal_pct": 0.0, "max_scrape_ms": 2.4342650000335198, "rss_mib": 9.4921875, "peak_mib": 9.4921875, "cpu_per_million": 16.65584037042589, "exit": 130}
+{"case": "publish", "qos": 1, "clients": 100, "interval_ms": 5, "target": 20000, "edition": "before", "pair": 1, "position": 1, "log": "publish-1-before-100-1-5.log", "seconds": 6.004914427500012, "received": 120046, "puback": 120046, "pubcomp": 0, "connects": 0, "rate": 19991.292373832875, "cpu_seconds": 1.69, "broker_cores": 0.40978519006547354, "busy_pct": 58.478081058726225, "steal_pct": 0.0, "max_scrape_ms": 3.8011980000192125, "rss_mib": 9.47265625, "peak_mib": 9.59765625, "cpu_per_million": 14.077936790896823, "exit": 130}
+{"case": "publish", "qos": 1, "clients": 100, "interval_ms": 5, "target": 20000, "edition": "after", "pair": 1, "position": 2, "log": "publish-1-after-100-1-5.log", "seconds": 6.0038373110000975, "received": 120104, "puback": 120105, "pubcomp": 0, "connects": 0, "rate": 20004.539393488914, "cpu_seconds": 1.5900000000000003, "broker_cores": 0.4051520509297097, "busy_pct": 56.18166526492851, "steal_pct": 0.0, "max_scrape_ms": 3.346587000010004, "rss_mib": 9.25, "peak_mib": 9.25, "cpu_per_million": 13.2385266102711, "exit": 130}
+{"case": "publish", "qos": 1, "clients": 100, "interval_ms": 2, "target": 50000, "edition": "after", "pair": 1, "position": 1, "log": "publish-1-after-100-1-2.log", "seconds": 6.041847178499893, "received": 296983, "puback": 296983, "pubcomp": 0, "connects": 0, "rate": 49154.338272047586, "cpu_seconds": 3.2800000000000002, "broker_cores": 0.793027009529497, "busy_pct": 99.24686192468619, "steal_pct": 0.0, "max_scrape_ms": 60.8323430000155, "rss_mib": 11.03125, "peak_mib": 11.03125, "cpu_per_million": 11.04440321499884, "exit": 130}
+{"case": "publish", "qos": 1, "clients": 100, "interval_ms": 2, "target": 50000, "edition": "before", "pair": 1, "position": 2, "log": "publish-1-before-100-1-2.log", "seconds": 6.011230705499997, "received": 293759, "puback": 293760, "pubcomp": 0, "connects": 0, "rate": 48868.36230245233, "cpu_seconds": 3.37, "broker_cores": 0.7927478137945838, "busy_pct": 99.49958298582152, "steal_pct": 0.0, "max_scrape_ms": 12.96324600002663, "rss_mib": 11.23828125, "peak_mib": 11.23828125, "cpu_per_million": 11.47198894331748, "exit": 130}
+{"case": "publish", "qos": 1, "clients": 100, "interval_ms": 1, "target": 100000, "edition": "before", "pair": 1, "position": 1, "log": "publish-1-before-100-1-1.log", "seconds": 6.052777742499984, "received": 317567, "puback": 317567, "pubcomp": 0, "connects": 0, "rate": 52466.32430762856, "cpu_seconds": 3.5799999999999996, "broker_cores": 0.8000701836442867, "busy_pct": 99.91714995857498, "steal_pct": 0.0, "max_scrape_ms": 72.04244599995491, "rss_mib": 12.65234375, "peak_mib": 12.90234375, "cpu_per_million": 11.273211637229307, "exit": 130}
+{"case": "publish", "qos": 1, "clients": 100, "interval_ms": 1, "target": 100000, "edition": "after", "pair": 1, "position": 2, "log": "publish-1-after-100-1-1.log", "seconds": 6.0591305035000005, "received": 319564, "puback": 319564, "pubcomp": 0, "connects": 0, "rate": 52740.90066477473, "cpu_seconds": 3.5100000000000002, "broker_cores": 0.8193725151046317, "busy_pct": 100.0, "steal_pct": 0.0, "max_scrape_ms": 71.16988899997523, "rss_mib": 12.1796875, "peak_mib": 12.1796875, "cpu_per_million": 10.983715312112754, "exit": 130}
+{"case": "publish", "qos": 2, "clients": 100, "interval_ms": 10, "target": 10000, "edition": "after", "pair": 1, "position": 1, "log": "publish-1-after-100-2-10.log", "seconds": 6.004452009000033, "received": 60045, "puback": 0, "pubcomp": 60046, "connects": 0, "rate": 10000.07992569496, "cpu_seconds": 1.56, "broker_cores": 0.4186723444923754, "busy_pct": 59.88467874794069, "steal_pct": 0.0, "max_scrape_ms": 5.501938999941558, "rss_mib": 9.390625, "peak_mib": 9.390625, "cpu_per_million": 25.98051461403947, "exit": 130}
+{"case": "publish", "qos": 2, "clients": 100, "interval_ms": 10, "target": 10000, "edition": "before", "pair": 1, "position": 2, "log": "publish-1-before-100-2-10.log", "seconds": 6.002934304499945, "received": 60036, "puback": 0, "pubcomp": 60048, "connects": 0, "rate": 10001.108950167181, "cpu_seconds": 1.57, "broker_cores": 0.40655067608695167, "busy_pct": 57.21694036300777, "steal_pct": 0.0, "max_scrape_ms": 3.033902999959537, "rss_mib": 9.7421875, "peak_mib": 9.7421875, "cpu_per_million": 26.150976081018054, "exit": 130}
+{"case": "publish", "qos": 2, "clients": 100, "interval_ms": 5, "target": 20000, "edition": "before", "pair": 1, "position": 1, "log": "publish-1-before-100-2-5.log", "seconds": 6.007674713000142, "received": 120120, "puback": 0, "pubcomp": 120137, "connects": 0, "rate": 19994.42475473408, "cpu_seconds": 2.69, "broker_cores": 0.6803460898366231, "busy_pct": 97.13804713804713, "steal_pct": 0.0, "max_scrape_ms": 5.809725999938564, "rss_mib": 9.86328125, "peak_mib": 9.86328125, "cpu_per_million": 22.394272394272395, "exit": 130}
+{"case": "publish", "qos": 2, "clients": 100, "interval_ms": 5, "target": 20000, "edition": "after", "pair": 1, "position": 2, "log": "publish-1-after-100-2-5.log", "seconds": 6.0053695750000315, "received": 120105, "puback": 0, "pubcomp": 120094, "connects": 0, "rate": 19999.601773051472, "cpu_seconds": 2.6500000000000004, "broker_cores": 0.6824007996210605, "busy_pct": 96.91666666666666, "steal_pct": 0.0, "max_scrape_ms": 3.311963999976797, "rss_mib": 9.6875, "peak_mib": 9.6875, "cpu_per_million": 22.06402730943758, "exit": 130}
+{"case": "publish", "qos": 2, "clients": 100, "interval_ms": 2, "target": 50000, "edition": "after", "pair": 1, "position": 1, "log": "publish-1-after-100-2-2.log", "seconds": 6.036525269499975, "received": 192576, "puback": 0, "pubcomp": 192690, "connects": 0, "rate": 31901.79638160476, "cpu_seconds": 3.0199999999999996, "broker_cores": 0.8527872857602435, "busy_pct": 99.9172870140612, "steal_pct": 0.0, "max_scrape_ms": 43.06207600006928, "rss_mib": 12.1796875, "peak_mib": 12.1796875, "cpu_per_million": 15.682120305749416, "exit": 130}
+{"case": "publish", "qos": 2, "clients": 100, "interval_ms": 2, "target": 50000, "edition": "before", "pair": 1, "position": 2, "log": "publish-1-before-100-2-2.log", "seconds": 6.062788638500024, "received": 192818, "puback": 0, "pubcomp": 192765, "connects": 0, "rate": 31803.516747320507, "cpu_seconds": 3.0700000000000003, "broker_cores": 0.8488493178401879, "busy_pct": 100.0, "steal_pct": 0.0, "max_scrape_ms": 64.8142170000483, "rss_mib": 12.50390625, "peak_mib": 12.62890625, "cpu_per_million": 15.921750044083023, "exit": 130}
+{"case": "publish", "qos": 2, "clients": 100, "interval_ms": 1, "target": 100000, "edition": "before", "pair": 1, "position": 1, "log": "publish-1-before-100-2-1.log", "seconds": 6.045184911499973, "received": 189177, "puback": 0, "pubcomp": 189351, "connects": 0, "rate": 31293.83182971323, "cpu_seconds": 3.09, "broker_cores": 0.8310524944312153, "busy_pct": 99.9172870140612, "steal_pct": 0.0, "max_scrape_ms": 46.41326700004811, "rss_mib": 12.765625, "peak_mib": 12.765625, "cpu_per_million": 16.33390951331293, "exit": 130}
+{"case": "publish", "qos": 2, "clients": 100, "interval_ms": 1, "target": 100000, "edition": "after", "pair": 1, "position": 2, "log": "publish-1-after-100-2-1.log", "seconds": 6.046877540999958, "received": 194607, "puback": 0, "pubcomp": 194531, "connects": 0, "rate": 32183.05624357299, "cpu_seconds": 3.05, "broker_cores": 0.8544896047531888, "busy_pct": 99.91769547325103, "steal_pct": 0.0, "max_scrape_ms": 65.06890600007864, "rss_mib": 12.31640625, "peak_mib": 12.31640625, "cpu_per_million": 15.672611982097253, "exit": 130}
+{"case": "publish", "qos": 0, "clients": 100, "interval_ms": 2, "target": 50000, "edition": "before", "pair": 2, "position": 1, "log": "publish-2-before-100-0-2.log", "seconds": 6.005977748999953, "received": 300056, "puback": 0, "pubcomp": 0, "connects": 0, "rate": 49959.559049309144, "cpu_seconds": 3.1399999999999997, "broker_cores": 0.5418228531635585, "busy_pct": 81.11361926260346, "steal_pct": 0.0, "max_scrape_ms": 6.245094000064455, "rss_mib": 9.58203125, "peak_mib": 9.58203125, "cpu_per_million": 10.464713253526007, "exit": 130}
+{"case": "publish", "qos": 0, "clients": 100, "interval_ms": 2, "target": 50000, "edition": "after", "pair": 2, "position": 2, "log": "publish-2-after-100-0-2.log", "seconds": 6.004551407499889, "received": 300104, "puback": 0, "pubcomp": 0, "connects": 0, "rate": 49979.42054841264, "cpu_seconds": 3.09, "broker_cores": 0.5405324694107982, "busy_pct": 80.20504731861199, "steal_pct": 0.0, "max_scrape_ms": 4.45827900000495, "rss_mib": 9.14453125, "peak_mib": 9.14453125, "cpu_per_million": 10.296430570735478, "exit": 130}
+{"case": "publish", "qos": 0, "clients": 100, "interval_ms": 1, "target": 100000, "edition": "after", "pair": 2, "position": 1, "log": "publish-2-after-100-0-1.log", "seconds": 6.007704174000082, "received": 522411, "puback": 0, "pubcomp": 0, "connects": 0, "rate": 86956.8448894123, "cpu_seconds": 4.7700000000000005, "broker_cores": 0.6411698859391842, "busy_pct": 98.91304347826086, "steal_pct": 0.0, "max_scrape_ms": 7.974790000048415, "rss_mib": 9.45703125, "peak_mib": 9.58203125, "cpu_per_million": 9.130741887134842, "exit": 130}
+{"case": "publish", "qos": 0, "clients": 100, "interval_ms": 1, "target": 100000, "edition": "before", "pair": 2, "position": 2, "log": "publish-2-before-100-0-1.log", "seconds": 6.13212917550004, "received": 536448, "puback": 0, "pubcomp": 0, "connects": 0, "rate": 87481.52308064445, "cpu_seconds": 4.92, "broker_cores": 0.6608913289354397, "busy_pct": 99.03691813804173, "steal_pct": 0.0, "max_scrape_ms": 253.43094800007293, "rss_mib": 9.8125, "peak_mib": 9.8125, "cpu_per_million": 9.171438797423049, "exit": 130}
+{"case": "publish", "qos": 0, "clients": 100, "interval_ms": 2, "target": 50000, "edition": "after", "pair": 3, "position": 1, "log": "publish-3-after-100-0-2.log", "seconds": 6.005344001000026, "received": 300051, "puback": 0, "pubcomp": 0, "connects": 0, "rate": 49963.99872347608, "cpu_seconds": 3.0700000000000003, "broker_cores": 0.5360427311847441, "busy_pct": 76.3519706691109, "steal_pct": 0.0, "max_scrape_ms": 4.919668000070487, "rss_mib": 9.28125, "peak_mib": 9.28125, "cpu_per_million": 10.231593962359733, "exit": 130}
+{"case": "publish", "qos": 0, "clients": 100, "interval_ms": 2, "target": 50000, "edition": "before", "pair": 3, "position": 2, "log": "publish-3-before-100-0-2.log", "seconds": 6.005474060999973, "received": 299844, "puback": 0, "pubcomp": 0, "connects": 0, "rate": 49928.44810490663, "cpu_seconds": 3.1, "broker_cores": 0.5328600152953034, "busy_pct": 74.28003972194637, "steal_pct": 0.0, "max_scrape_ms": 5.382198999996035, "rss_mib": 9.62109375, "peak_mib": 9.62109375, "cpu_per_million": 10.338709462253705, "exit": 130}
+{"case": "publish", "qos": 0, "clients": 100, "interval_ms": 1, "target": 100000, "edition": "before", "pair": 3, "position": 1, "log": "publish-3-before-100-0-1.log", "seconds": 6.005674592499986, "received": 529253, "puback": 0, "pubcomp": 0, "connects": 0, "rate": 88125.48729512292, "cpu_seconds": 4.83, "broker_cores": 0.6421771510591563, "busy_pct": 99.16247906197655, "steal_pct": 0.0, "max_scrape_ms": 5.429227999911745, "rss_mib": 9.65625, "peak_mib": 9.65625, "cpu_per_million": 9.12607014036765, "exit": 130}
+{"case": "publish", "qos": 0, "clients": 100, "interval_ms": 1, "target": 100000, "edition": "after", "pair": 3, "position": 2, "log": "publish-3-after-100-0-1.log", "seconds": 6.011584107499971, "received": 567165, "puback": 0, "pubcomp": 0, "connects": 0, "rate": 94345.34888939052, "cpu_seconds": 4.880000000000001, "broker_cores": 0.6469898666389143, "busy_pct": 99.16597164303586, "steal_pct": 0.0, "max_scrape_ms": 9.84120799989796, "rss_mib": 9.31640625, "peak_mib": 9.31640625, "cpu_per_million": 8.604198072871212, "exit": 130}

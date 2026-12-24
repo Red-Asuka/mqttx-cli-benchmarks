@@ -6,6 +6,22 @@ the locked release profile on one runner. Pilot repeats QoS 0 at 50k and 100k th
 alternating order. The CPU chart displays matched QoS 0 samples across rates. See the summary
 for all QoS levels and the number of matched pairs.
 
+## Rust CLI PR #2277
+
+[Job](https://github.com/Red-Asuka/mqttx-cli-benchmarks/actions/runs/51541857537) · [Results](reports/rust-2277/summary.md) · [Raw observations](reports/rust-2277/samples.csv) · [Environment](reports/rust-2277/environment.json)
+
+This pilot compares [main at 70a5d9e9](https://github.com/emqx/MQTTX/commit/70a5d9e9a5ab0b5c90f55f021d650f6000ff1bba)
+and [PR #2277 at 2b9fc525](https://github.com/emqx/MQTTX/commit/2b9fc525cb9ece14002246eeb83b0dcca2879f16)
+on one two-vCPU AMD Linux runner. All six fixed-count checks passed. The two builds share the same preview version.
+
+- With 10,000 idle connections, five-second median RSS fell from 316.36 to 289.46 MiB in the single pair.
+- At 50k QoS 0 packets/s, median CLI CPU time per million packets fell from 10.46 to 10.23 seconds. All three pairs matched. The 10k single pair went in the opposite direction.
+- At a 100k target, median ingress rose from 87,482 to 91,769 packets/s. Host utilization was about 99%. None of the three pairs met the rate criteria for a CPU comparison.
+
+![Idle memory, CPU cost and measured ingress before and after PR #2277](reports/rust-2277/overview.png)
+
+## Original Node and Rust pilot
+
 The Node and Rust release comparison below runs on [main](https://github.com/Red-Asuka/mqttx-cli-benchmarks/tree/main).
 
 Compare packaged Node and Rust editions of MQTTX CLI on a single Linux x86-64 runner. Each job measures command latency, idle memory, broker ingress, CPU cost and executable size. EMQX runs locally with ephemeral ports bound to loopback.

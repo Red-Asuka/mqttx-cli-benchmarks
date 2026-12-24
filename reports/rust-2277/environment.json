@@ -1,0 +1,65 @@
+{
+  "sources": {
+    "before": {
+      "source": "https://github.com/emqx/MQTTX/commit/70a5d9e9a5ab0b5c90f55f021d650f6000ff1bba",
+      "commit": "70a5d9e9a5ab0b5c90f55f021d650f6000ff1bba",
+      "rustc": "rustc 1.94.0 (4a4ef493e 2026-03-02)",
+      "sha256": "7a85a5271f4e922aae711bf9c7097058063a531750fa44617937248b939def9e",
+      "size": 3181712,
+      "version": "0.1.0-preview-rs.1"
+    },
+    "after": {
+      "source": "https://github.com/emqx/MQTTX/commit/2b9fc525cb9ece14002246eeb83b0dcca2879f16",
+      "commit": "2b9fc525cb9ece14002246eeb83b0dcca2879f16",
+      "rustc": "rustc 1.94.0 (4a4ef493e 2026-03-02)",
+      "sha256": "b8a83afb7dc30ea67c611c104e95ee9c810c91ba391ce1b3ac467cefe596cb91",
+      "size": 3217088,
+      "version": "0.1.0-preview-rs.1"
+    }
+  },
+  "broker": "emqx/emqx:6.3.3",
+  "cpus": 2,
+  "cpu": "AMD EPYC 9V45 96-Core Processor",
+  "memory_mib": 7932.578125,
+  "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+  "runner_image": "20261129.29.1",
+  "commit": "ecda60c74957bc830ba53bc65fca1453bb05bfac",
+  "run": "51541857537",
+  "nofile": 65536,
+  "utc": "2026-12-24T08:07:10Z",
+  "profile": "pilot",
+  "config": {
+    "rounds": 1,
+    "high_qos0_rounds": 3,
+    "warmup": 2,
+    "idle": 5,
+    "publish": 6,
+    "interval": 5
+  },
+  "image": "sha256:96ed6df9612314b73486a11259e37b4471e71cd5bbb97698fe84e2339704b8df",
+  "clients": [
+    100,
+    500,
+    1000,
+    5000,
+    10000
+  ],
+  "loads": [
+    [
+      100,
+      10
+    ],
+    [
+      100,
+      5
+    ],
+    [
+      100,
+      2
+    ],
+    [
+      100,
+      1
+    ]
+  ]
+}
