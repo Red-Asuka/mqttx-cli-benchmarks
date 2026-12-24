@@ -28,12 +28,14 @@ class Broker:
     def __enter__(self):
         env = dict(os.environ, EMQX_DASHBOARD__DEFAULT_PASSWORD=self.password)
         self.container = docker("run", "-d", "--rm", "-p", "127.0.0.1::1883",
+                                "-p", "127.0.0.1::8883", "-e", "EMQX_MQTT__MAX_PACKET_SIZE=2MB",
                                 "-p", "127.0.0.1::18083", "-e", "EMQX_DASHBOARD__DEFAULT_PASSWORD",
                                 "-e", "EMQX_TELEMETRY__ENABLE=false", IMAGE, env=env)
         try:
             info = json.loads(docker("inspect", self.container))[0]
             ports = info["NetworkSettings"]["Ports"]
             self.port = ports["1883/tcp"][0]["HostPort"]
+            self.tls = ports["8883/tcp"][0]["HostPort"]
             self.api = "http://127.0.0.1:" + ports["18083/tcp"][0]["HostPort"] + "/api/v5/"
             self.image = info["Image"]
             cg = Path(f"/proc/{info['State']['Pid']}/cgroup").read_text()
@@ -93,6 +95,6 @@ class Broker:
                 raise RuntimeError(f"Expected {expected} live connections, got {actual}")
             time.sleep(.2)
 
-    def metrics(self):
+    def metrics(self, fields=FIELDS):
         data = self.get("metrics?aggregate=true")
-        return {k: data[k] for k in FIELDS}
+        return {k: data[k] for k in fields}

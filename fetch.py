@@ -59,11 +59,23 @@ def artifact(spec, name):
                       archive_sha256=meta["digest"].split(":")[1])
 
 
+def built(sha, name):
+    root = Path("source")
+    head = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=root, text=True).strip()
+    if sha != head:
+        raise ValueError("Unexpected Rust commit")
+    data = (root / "cli-rs/target/x86_64-unknown-linux-gnu/release/mqttx").read_bytes()
+    return data, dict(source=f"https://github.com/{REPO}/commit/{sha}", commit=sha,
+                      rustc="1.94.0", asset=name)
+
+
 def main(node, rust):
     sources = {}
     for edition, spec, name in [("node", node, "mqttx-cli-linux-x64"),
                                 ("rust", rust, "mqttx-cli-rs-linux-x64")]:
         fetch = artifact if edition == "rust" and spec.startswith("ci:") else release
+        if edition == "rust" and re.fullmatch("[a-f0-9]{40}", spec):
+            fetch = built
         data, info = fetch(spec, name)
         if data[:5] != b"\x7fELF\x02" or data[18:20] != b"\x3e\x00":
             raise ValueError("Expected an x86-64 Linux ELF executable")

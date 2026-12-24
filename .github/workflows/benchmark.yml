@@ -10,15 +10,15 @@ on:
         default: v1.14.1
         type: string
       rust:
-        description: 'Rust release tag or ci:<artifact ID>:<binary SHA256>'
+        description: 'Trusted MQTTX commit (40 hex digits), Rust release tag or ci:<artifact ID>:<binary SHA256>'
         required: true
         type: string
       profile:
-        description: Pilot for chart review or full for repeated measurements
+        description: Compare includes workload coverage and repeated high-rate QoS 0
         required: true
         default: pilot
         type: choice
-        options: [pilot, full]
+        options: [pilot, compare, full]
 
 permissions:
   contents: read
@@ -27,7 +27,7 @@ permissions:
 jobs:
   compare:
     runs-on: ubuntu-24.04
-    timeout-minutes: ${{ inputs.profile == 'full' && 350 || 35 }}
+    timeout-minutes: ${{ inputs.profile == 'full' && 350 || 60 }}
     env:
       MPLBACKEND: Agg
       PYTHONUNBUFFERED: '1'
@@ -40,7 +40,27 @@ jobs:
           python3 -m venv .venv
           .venv/bin/python -m pip install -q -r requirements.txt
           .venv/bin/python -m unittest -v
+      - name: Check out the exact Rust CLI revision
+        if: ${{ !startsWith(inputs.rust, 'cli-rs-v') && !startsWith(inputs.rust, 'ci:') }}
+        uses: actions/checkout@v6
+        with:
+          repository: emqx/MQTTX
+          ref: ${{ inputs.rust }}
+          path: source
+          persist-credentials: false
+          sparse-checkout: cli-rs
+      - name: Build the locked Rust CLI release
+        if: ${{ !startsWith(inputs.rust, 'cli-rs-v') && !startsWith(inputs.rust, 'ci:') }}
+        env:
+          RUST_SOURCE: ${{ inputs.rust }}
+        working-directory: source/cli-rs
+        run: |
+          [[ "$RUST_SOURCE" =~ ^[a-f0-9]{40}$ ]]
+          test "$(git rev-parse HEAD)" = "$RUST_SOURCE"
+          rustup toolchain install 1.94.0 --profile minimal
+          cargo +1.94.0 build --locked --release --target x86_64-unknown-linux-gnu
       - name: Download and verify both packages
+        id: packages
         env:
           GH_TOKEN: ${{ github.token }}
           NODE_TAG: ${{ inputs.node }}
@@ -50,11 +70,18 @@ jobs:
         env:
           PROFILE: ${{ inputs.profile }}
         run: .venv/bin/python benchmark.py "$PROFILE"
+      - name: Run extended scenarios on the same runner
+        if: ${{ !cancelled() && steps.packages.outcome == 'success' && inputs.profile == 'compare' }}
+        run: .venv/bin/python scenarios.py
       - name: Render charts and summary
         if: ${{ !cancelled() && hashFiles('results/samples.jsonl') != '' }}
         run: |
           .venv/bin/python report.py results
           cat results/summary.md >> "$GITHUB_STEP_SUMMARY"
+          if test -f results/scenarios.jsonl; then
+            .venv/bin/python coverage_report.py results
+            cat results/scenarios.md >> "$GITHUB_STEP_SUMMARY"
+          fi
       - uses: actions/upload-artifact@v6
         if: ${{ !cancelled() }}
         with:

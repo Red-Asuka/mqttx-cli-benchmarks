@@ -70,6 +70,8 @@ def markdown(meta, rows, items, skipped):
              f"{cfg['idle']} s idle · {cfg['publish']} s publish · MQTT 5 · TCP · 256 B · 16 in flight", ""]
     if meta["profile"] == "pilot":
         lines += ["**Short pilot.** Throughput and RSS are single observations per edition and load.", ""]
+    if meta["profile"] == "compare":
+        lines += ["Three alternating pairs at 50k and 100k QoS 0. Other loads have one pair.", ""]
     lines += ["| Source | Reported version | File size | SHA256 |", "|---|---|---:|---|"]
     for ed, src in meta["sources"].items():
         lines.append(f"| [{ed.title()}]({src['source']}) | {src['version']} | "
