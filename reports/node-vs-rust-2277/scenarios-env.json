@@ -1,0 +1,208 @@
+{
+  "sources": {
+    "node": {
+      "source": "https://github.com/emqx/MQTTX/releases/tag/v1.14.1",
+      "tag": "v1.14.1",
+      "asset": "mqttx-cli-linux-x64",
+      "sha256": "37700f62bef8393e830f64904975bbd5b51875cd9f922ad02c6012dee01586cd",
+      "size": 83076981
+    },
+    "rust": {
+      "source": "https://github.com/emqx/MQTTX/commit/2b9fc525cb9ece14002246eeb83b0dcca2879f16",
+      "commit": "2b9fc525cb9ece14002246eeb83b0dcca2879f16",
+      "rustc": "1.94.0",
+      "asset": "mqttx-cli-rs-linux-x64",
+      "sha256": "b8a83afb7dc30ea67c611c104e95ee9c810c91ba391ce1b3ac467cefe596cb91",
+      "size": 3217088
+    }
+  },
+  "broker": "emqx/emqx:6.3.3",
+  "cpus": 2,
+  "cpu": "Intel(R) Xeon(R) 6975P-C",
+  "memory_mib": 7776.25,
+  "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.39",
+  "runner_image": "20261129.29.1",
+  "commit": "ac33a331ab2af77656804c903713c497dff93cf5",
+  "run": "51546738834",
+  "nofile": 65536,
+  "utc": "2026-12-24T08:48:56Z",
+  "cases": [
+    [
+      "e2e_tcp",
+      "e2e",
+      [
+        false,
+        100
+      ]
+    ],
+    [
+      "e2e_tls",
+      "e2e",
+      [
+        true,
+        100
+      ]
+    ],
+    [
+      "json_pipe",
+      "stream",
+      [
+        5000,
+        1000
+      ]
+    ],
+    [
+      "clean_reconnect",
+      "reconnect",
+      [
+        5,
+        false
+      ]
+    ],
+    [
+      "reconnect",
+      "reconnect",
+      [
+        5
+      ]
+    ],
+    [
+      "fanout_q0_10k",
+      "subscribe",
+      [
+        0,
+        10000
+      ]
+    ],
+    [
+      "fanout_q0_50k",
+      "subscribe",
+      [
+        0,
+        50000
+      ]
+    ],
+    [
+      "fanout_q1_10k",
+      "subscribe",
+      [
+        1,
+        10000
+      ]
+    ],
+    [
+      "fanout_q2_10k",
+      "subscribe",
+      [
+        2,
+        10000
+      ]
+    ],
+    [
+      "tcp_pub",
+      "publish",
+      [
+        256,
+        100,
+        10
+      ]
+    ],
+    [
+      "tls_pub",
+      "publish",
+      [
+        256,
+        100,
+        10,
+        true
+      ]
+    ],
+    [
+      "size_1k",
+      "publish",
+      [
+        1024,
+        10,
+        1
+      ]
+    ],
+    [
+      "size_10k",
+      "publish",
+      [
+        10240,
+        5,
+        1
+      ]
+    ],
+    [
+      "size_100k",
+      "publish",
+      [
+        102400,
+        1,
+        2
+      ]
+    ],
+    [
+      "size_1m",
+      "publish",
+      [
+        1048576,
+        1,
+        20
+      ]
+    ],
+    [
+      "tcp_1k",
+      "ramp",
+      [
+        1000,
+        5
+      ]
+    ],
+    [
+      "tls_1k",
+      "ramp",
+      [
+        1000,
+        5,
+        true
+      ]
+    ],
+    [
+      "burst_1k",
+      "ramp",
+      [
+        1000,
+        0
+      ]
+    ],
+    [
+      "fast_10k",
+      "ramp",
+      [
+        10000,
+        1
+      ]
+    ],
+    [
+      "burst_10k",
+      "ramp",
+      [
+        10000,
+        0
+      ]
+    ],
+    [
+      "soak_q0_10k",
+      "soak",
+      [
+        300,
+        30
+      ]
+    ]
+  ],
+  "image": "sha256:96ed6df9612314b73486a11259e37b4471e71cd5bbb97698fe84e2339704b8df",
+  "max_packet": "2MB"
+}

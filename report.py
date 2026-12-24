@@ -120,8 +120,11 @@ def draw(folder, meta, items, kind):
     else:
         {"startup": startup, "memory": memory, "cpu": cpu}[kind](fig, (.143, .19, .78, .454), items)
     cfg = meta["config"]
-    note = (f"EMQX 6.3.3  /  same host  ·  {meta['cpus']} vCPU  ·  {cfg['rounds']} load pair"
-            f"{'s' if cfg['rounds'] > 1 else ''}  ·  {cfg['idle']} s idle  ·  {cfg['publish']} s publish")
+    rounds = f"{cfg['rounds']} load pair" + ("s" if cfg['rounds'] > 1 else "")
+    if 'high_qos0_rounds' in cfg:
+        rounds = f"{cfg['rounds']} pair ({cfg['high_qos0_rounds']} for QoS 0 at 50k/100k)"
+    note = (f"EMQX 6.3.3  /  same host  ·  {meta['cpus']} vCPU  ·  {rounds}"
+            f"  ·  {cfg['idle']} s idle  ·  {cfg['publish']} s publish")
     fig.text(left, .045 if overview else .054, note, color=SUB, fontsize=9)
     if wide:
         fig.text(1-left, .045 if overview else .054, "MQTT 5  /  TCP  ·  256 B  ·  discrete load steps",

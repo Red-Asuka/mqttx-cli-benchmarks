@@ -66,7 +66,7 @@ def markdown(meta, rows, items, skipped):
     lines = ["# MQTTX CLI benchmarks", "",
              f"{meta['profile'].upper()} · {meta['utc']} · EMQX 6.3.3 on the same Linux host",
              f" · {meta['cpus']} vCPU · {meta['cpu']} · {meta['memory_mib']/1024:.1f} GiB RAM", "",
-             f"{cfg['rounds']} planned pair(s) per load · {cfg['warmup']} s warmup · "
+             f"{cfg['rounds']} base pair(s) per load · {cfg['warmup']} s warmup · "
              f"{cfg['idle']} s idle · {cfg['publish']} s publish · MQTT 5 · TCP · 256 B · 16 in flight", ""]
     if meta["profile"] == "pilot":
         lines += ["**Short pilot.** Throughput and RSS are single observations per edition and load.", ""]

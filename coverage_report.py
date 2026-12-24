@@ -36,6 +36,8 @@ def render(folder):
                 cells = []
                 for key,fmt in fields:
                     value = r.get(key)
+                    if key == "count" and name == "soak_q0_10k":
+                        value = r.get("received")
                     if key=="cpu_per_million" and not comparable(samples):
                         value = None
                     cells.append(format(value,fmt) if value is not None else "—")
