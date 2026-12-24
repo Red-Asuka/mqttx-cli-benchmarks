@@ -1,0 +1,240 @@
+{"case": "check", "edition": "node", "qos": 0, "received": 10003, "puback": 0, "pubcomp": 0, "cli_confirmed": true}
+{"case": "check", "edition": "rust", "qos": 0, "received": 10003, "puback": 0, "pubcomp": 0, "cli_confirmed": true}
+{"case": "check", "edition": "node", "qos": 1, "received": 10003, "puback": 10003, "pubcomp": 0, "cli_confirmed": true}
+{"case": "check", "edition": "rust", "qos": 1, "received": 10003, "puback": 10003, "pubcomp": 0, "cli_confirmed": true}
+{"case": "check", "edition": "node", "qos": 2, "received": 10003, "puback": 0, "pubcomp": 10003, "cli_confirmed": true}
+{"case": "check", "edition": "rust", "qos": 2, "received": 10003, "puback": 0, "pubcomp": 10003, "cli_confirmed": true}
+{"case": "version", "edition": "node", "pair": 1, "ms": 79.54123400000412}
+{"case": "version", "edition": "rust", "pair": 1, "ms": 1.3093600000217975}
+{"case": "version", "edition": "rust", "pair": 2, "ms": 2.194559999992407}
+{"case": "version", "edition": "node", "pair": 2, "ms": 73.20707799999582}
+{"case": "version", "edition": "node", "pair": 3, "ms": 76.07157099999995}
+{"case": "version", "edition": "rust", "pair": 3, "ms": 2.3128760000190596}
+{"case": "version", "edition": "rust", "pair": 4, "ms": 2.1342679999918346}
+{"case": "version", "edition": "node", "pair": 4, "ms": 79.73290600000382}
+{"case": "version", "edition": "node", "pair": 5, "ms": 88.87341999999876}
+{"case": "version", "edition": "rust", "pair": 5, "ms": 2.4961670000038794}
+{"case": "version", "edition": "rust", "pair": 6, "ms": 2.2416159999920637}
+{"case": "version", "edition": "node", "pair": 6, "ms": 78.91765800002304}
+{"case": "version", "edition": "node", "pair": 7, "ms": 80.00132899999812}
+{"case": "version", "edition": "rust", "pair": 7, "ms": 2.4624780000124247}
+{"case": "version", "edition": "rust", "pair": 8, "ms": 2.2150449999855937}
+{"case": "version", "edition": "node", "pair": 8, "ms": 76.15283700002351}
+{"case": "version", "edition": "node", "pair": 9, "ms": 77.4789920000103}
+{"case": "version", "edition": "rust", "pair": 9, "ms": 2.370347999999467}
+{"case": "version", "edition": "rust", "pair": 10, "ms": 2.1825139999975818}
+{"case": "version", "edition": "node", "pair": 10, "ms": 75.597412999997}
+{"case": "version", "edition": "node", "pair": 11, "ms": 73.81135099998914}
+{"case": "version", "edition": "rust", "pair": 11, "ms": 2.2541380000120625}
+{"case": "version", "edition": "rust", "pair": 12, "ms": 2.152567000024419}
+{"case": "version", "edition": "node", "pair": 12, "ms": 75.65626299998485}
+{"case": "version", "edition": "node", "pair": 13, "ms": 77.09894000001327}
+{"case": "version", "edition": "rust", "pair": 13, "ms": 1.3347719999785568}
+{"case": "version", "edition": "rust", "pair": 14, "ms": 2.2062219999838817}
+{"case": "version", "edition": "node", "pair": 14, "ms": 74.72089799998116}
+{"case": "version", "edition": "node", "pair": 15, "ms": 77.62108800000078}
+{"case": "version", "edition": "rust", "pair": 15, "ms": 2.403047999990804}
+{"case": "version", "edition": "rust", "pair": 16, "ms": 2.2872800000186544}
+{"case": "version", "edition": "node", "pair": 16, "ms": 77.29865799998947}
+{"case": "version", "edition": "node", "pair": 17, "ms": 77.18499899999642}
+{"case": "version", "edition": "rust", "pair": 17, "ms": 2.6356349999900885}
+{"case": "version", "edition": "rust", "pair": 18, "ms": 1.2705929999867749}
+{"case": "version", "edition": "node", "pair": 18, "ms": 85.54345299998545}
+{"case": "version", "edition": "node", "pair": 19, "ms": 80.13992899998357}
+{"case": "version", "edition": "rust", "pair": 19, "ms": 2.47928400000319}
+{"case": "version", "edition": "rust", "pair": 20, "ms": 2.269528999988779}
+{"case": "version", "edition": "node", "pair": 20, "ms": 76.6864420000104}
+{"case": "version", "edition": "node", "pair": 21, "ms": 76.49109700000167}
+{"case": "version", "edition": "rust", "pair": 21, "ms": 2.378292999992482}
+{"case": "version", "edition": "rust", "pair": 22, "ms": 2.174696999986736}
+{"case": "version", "edition": "node", "pair": 22, "ms": 75.86624999999003}
+{"case": "version", "edition": "node", "pair": 23, "ms": 78.2041809999896}
+{"case": "version", "edition": "rust", "pair": 23, "ms": 2.444709999991801}
+{"case": "version", "edition": "rust", "pair": 24, "ms": 2.205785000001015}
+{"case": "version", "edition": "node", "pair": 24, "ms": 77.13948399998571}
+{"case": "version", "edition": "node", "pair": 25, "ms": 76.75916100001245}
+{"case": "version", "edition": "rust", "pair": 25, "ms": 2.332642000027363}
+{"case": "version", "edition": "rust", "pair": 26, "ms": 2.178718000010349}
+{"case": "version", "edition": "node", "pair": 26, "ms": 76.86860199999046}
+{"case": "version", "edition": "node", "pair": 27, "ms": 77.70313299999998}
+{"case": "version", "edition": "rust", "pair": 27, "ms": 2.360848999984455}
+{"case": "version", "edition": "rust", "pair": 28, "ms": 2.217960000024277}
+{"case": "version", "edition": "node", "pair": 28, "ms": 77.96060600000487}
+{"case": "version", "edition": "node", "pair": 29, "ms": 80.37537900000302}
+{"case": "version", "edition": "rust", "pair": 29, "ms": 2.379265000001851}
+{"case": "version", "edition": "rust", "pair": 30, "ms": 2.2453720000044086}
+{"case": "version", "edition": "node", "pair": 30, "ms": 79.58306999998399}
+{"case": "version", "edition": "node", "pair": 31, "ms": 77.59321199998226}
+{"case": "version", "edition": "rust", "pair": 31, "ms": 2.401593000001867}
+{"case": "version", "edition": "rust", "pair": 32, "ms": 2.210133999994923}
+{"case": "version", "edition": "node", "pair": 32, "ms": 74.40498500000103}
+{"case": "version", "edition": "node", "pair": 33, "ms": 74.58343100000775}
+{"case": "version", "edition": "rust", "pair": 33, "ms": 2.3547039999982644}
+{"case": "version", "edition": "rust", "pair": 34, "ms": 2.162636999997858}
+{"case": "version", "edition": "node", "pair": 34, "ms": 73.82130199999892}
+{"case": "version", "edition": "node", "pair": 35, "ms": 75.28075600001216}
+{"case": "version", "edition": "rust", "pair": 35, "ms": 2.2078570000019226}
+{"case": "version", "edition": "rust", "pair": 36, "ms": 1.1564960000214342}
+{"case": "version", "edition": "node", "pair": 36, "ms": 74.18870899999774}
+{"case": "version", "edition": "node", "pair": 37, "ms": 74.05596000000969}
+{"case": "version", "edition": "rust", "pair": 37, "ms": 2.181180999997423}
+{"case": "version", "edition": "rust", "pair": 38, "ms": 2.1250690000158556}
+{"case": "version", "edition": "node", "pair": 38, "ms": 73.95638400001303}
+{"case": "version", "edition": "node", "pair": 39, "ms": 75.90486500001248}
+{"case": "version", "edition": "rust", "pair": 39, "ms": 1.1517610000169043}
+{"case": "version", "edition": "rust", "pair": 40, "ms": 2.1371530000067196}
+{"case": "version", "edition": "node", "pair": 40, "ms": 76.37227899999743}
+{"case": "version", "edition": "node", "pair": 41, "ms": 74.29610799999864}
+{"case": "version", "edition": "rust", "pair": 41, "ms": 1.1247099999991406}
+{"case": "version", "edition": "rust", "pair": 42, "ms": 2.1496909999996205}
+{"case": "version", "edition": "node", "pair": 42, "ms": 72.8298999999879}
+{"case": "version", "edition": "node", "pair": 43, "ms": 74.68296300001498}
+{"case": "version", "edition": "rust", "pair": 43, "ms": 2.1790360000011333}
+{"case": "version", "edition": "rust", "pair": 44, "ms": 2.118647000003193}
+{"case": "version", "edition": "node", "pair": 44, "ms": 71.94137799999112}
+{"case": "version", "edition": "node", "pair": 45, "ms": 78.04189699999142}
+{"case": "version", "edition": "rust", "pair": 45, "ms": 2.293538999992961}
+{"case": "version", "edition": "rust", "pair": 46, "ms": 2.1617530000241914}
+{"case": "version", "edition": "node", "pair": 46, "ms": 76.89702900000839}
+{"case": "version", "edition": "node", "pair": 47, "ms": 76.20945099998266}
+{"case": "version", "edition": "rust", "pair": 47, "ms": 2.4302719999980127}
+{"case": "version", "edition": "rust", "pair": 48, "ms": 2.2061729999904856}
+{"case": "version", "edition": "node", "pair": 48, "ms": 76.6149210000151}
+{"case": "version", "edition": "node", "pair": 49, "ms": 74.30935299998964}
+{"case": "version", "edition": "rust", "pair": 49, "ms": 2.3830229999930452}
+{"case": "version", "edition": "rust", "pair": 50, "ms": 2.2244010000065373}
+{"case": "version", "edition": "node", "pair": 50, "ms": 75.72687699999392}
+{"case": "pub", "edition": "node", "pair": 1, "ms": 192.51506899999526}
+{"case": "pub", "edition": "rust", "pair": 1, "ms": 6.498683000017991}
+{"case": "pub", "edition": "rust", "pair": 2, "ms": 2.1064800000090145}
+{"case": "pub", "edition": "node", "pair": 2, "ms": 197.9077979999886}
+{"case": "pub", "edition": "node", "pair": 3, "ms": 200.03981400000725}
+{"case": "pub", "edition": "rust", "pair": 3, "ms": 2.550624999997808}
+{"case": "pub", "edition": "rust", "pair": 4, "ms": 3.223298000023078}
+{"case": "pub", "edition": "node", "pair": 4, "ms": 197.61537899998416}
+{"case": "pub", "edition": "node", "pair": 5, "ms": 195.6143009999778}
+{"case": "pub", "edition": "rust", "pair": 5, "ms": 2.6782760000116923}
+{"case": "pub", "edition": "rust", "pair": 6, "ms": 2.029619000012417}
+{"case": "pub", "edition": "node", "pair": 6, "ms": 181.912772000004}
+{"case": "pub", "edition": "node", "pair": 7, "ms": 200.04970700000513}
+{"case": "pub", "edition": "rust", "pair": 7, "ms": 2.744575999997778}
+{"case": "pub", "edition": "rust", "pair": 8, "ms": 2.1274929999890446}
+{"case": "pub", "edition": "node", "pair": 8, "ms": 202.40037399997846}
+{"case": "pub", "edition": "node", "pair": 9, "ms": 201.41197600000282}
+{"case": "pub", "edition": "rust", "pair": 9, "ms": 2.7808170000014343}
+{"case": "pub", "edition": "rust", "pair": 10, "ms": 2.2139680000066164}
+{"case": "pub", "edition": "node", "pair": 10, "ms": 198.58629499998415}
+{"case": "pub", "edition": "node", "pair": 11, "ms": 199.1694220000113}
+{"case": "pub", "edition": "rust", "pair": 11, "ms": 2.7523759999894537}
+{"case": "pub", "edition": "rust", "pair": 12, "ms": 2.2097190000067712}
+{"case": "pub", "edition": "node", "pair": 12, "ms": 197.10883499999454}
+{"case": "pub", "edition": "node", "pair": 13, "ms": 187.17095200000244}
+{"case": "pub", "edition": "rust", "pair": 13, "ms": 2.669068000017205}
+{"case": "pub", "edition": "rust", "pair": 14, "ms": 2.1954789999938384}
+{"case": "pub", "edition": "node", "pair": 14, "ms": 207.1517190000236}
+{"case": "pub", "edition": "node", "pair": 15, "ms": 211.97538499998814}
+{"case": "pub", "edition": "rust", "pair": 15, "ms": 3.365591000004997}
+{"case": "pub", "edition": "rust", "pair": 16, "ms": 2.4342579999938607}
+{"case": "pub", "edition": "node", "pair": 16, "ms": 208.3699519999982}
+{"case": "pub", "edition": "node", "pair": 17, "ms": 203.94809900000155}
+{"case": "pub", "edition": "rust", "pair": 17, "ms": 2.7925459999949}
+{"case": "pub", "edition": "rust", "pair": 18, "ms": 2.310692000008885}
+{"case": "pub", "edition": "node", "pair": 18, "ms": 204.5609689999992}
+{"case": "pub", "edition": "node", "pair": 19, "ms": 204.54061399999546}
+{"case": "pub", "edition": "rust", "pair": 19, "ms": 2.6090770000166685}
+{"case": "pub", "edition": "rust", "pair": 20, "ms": 2.347562000011294}
+{"case": "pub", "edition": "node", "pair": 20, "ms": 207.87244799998916}
+{"case": "pub", "edition": "node", "pair": 21, "ms": 200.71927899999764}
+{"case": "pub", "edition": "rust", "pair": 21, "ms": 2.552850000000717}
+{"case": "pub", "edition": "rust", "pair": 22, "ms": 2.3762550000014926}
+{"case": "pub", "edition": "node", "pair": 22, "ms": 201.52230200000076}
+{"case": "pub", "edition": "node", "pair": 23, "ms": 202.0560699999976}
+{"case": "pub", "edition": "rust", "pair": 23, "ms": 2.521742999988419}
+{"case": "pub", "edition": "rust", "pair": 24, "ms": 2.3862930000007054}
+{"case": "pub", "edition": "node", "pair": 24, "ms": 186.385625000014}
+{"case": "pub", "edition": "node", "pair": 25, "ms": 199.30350500001737}
+{"case": "pub", "edition": "rust", "pair": 25, "ms": 2.620782999997573}
+{"case": "pub", "edition": "rust", "pair": 26, "ms": 2.1146779999980936}
+{"case": "pub", "edition": "node", "pair": 26, "ms": 197.7599429999941}
+{"case": "pub", "edition": "node", "pair": 27, "ms": 200.03134099999897}
+{"case": "pub", "edition": "rust", "pair": 27, "ms": 2.5894559999812827}
+{"case": "pub", "edition": "rust", "pair": 28, "ms": 2.185494999991988}
+{"case": "pub", "edition": "node", "pair": 28, "ms": 196.13096800000562}
+{"case": "pub", "edition": "node", "pair": 29, "ms": 202.95518699998638}
+{"case": "pub", "edition": "rust", "pair": 29, "ms": 2.572357999980568}
+{"case": "pub", "edition": "rust", "pair": 30, "ms": 2.2131620000038765}
+{"case": "pub", "edition": "node", "pair": 30, "ms": 185.52785600002153}
+{"case": "pub", "edition": "node", "pair": 31, "ms": 201.108497000007}
+{"case": "pub", "edition": "rust", "pair": 31, "ms": 2.546746999996685}
+{"case": "pub", "edition": "rust", "pair": 32, "ms": 2.1601889999942614}
+{"case": "pub", "edition": "node", "pair": 32, "ms": 194.5479359999922}
+{"case": "pub", "edition": "node", "pair": 33, "ms": 183.93552000000568}
+{"case": "pub", "edition": "rust", "pair": 33, "ms": 2.726652999996304}
+{"case": "pub", "edition": "rust", "pair": 34, "ms": 2.0588330000066435}
+{"case": "pub", "edition": "node", "pair": 34, "ms": 194.88300300000105}
+{"case": "pub", "edition": "node", "pair": 35, "ms": 185.40613099997927}
+{"case": "pub", "edition": "rust", "pair": 35, "ms": 2.5200450000113506}
+{"case": "pub", "edition": "rust", "pair": 36, "ms": 2.176268999988906}
+{"case": "pub", "edition": "node", "pair": 36, "ms": 201.94189099998994}
+{"case": "pub", "edition": "node", "pair": 37, "ms": 203.22419699999728}
+{"case": "pub", "edition": "rust", "pair": 37, "ms": 3.8812449999738874}
+{"case": "pub", "edition": "rust", "pair": 38, "ms": 2.1818329999803154}
+{"case": "pub", "edition": "node", "pair": 38, "ms": 207.7840970000011}
+{"case": "pub", "edition": "node", "pair": 39, "ms": 207.91661500001624}
+{"case": "pub", "edition": "rust", "pair": 39, "ms": 2.6186080000059064}
+{"case": "pub", "edition": "rust", "pair": 40, "ms": 2.2659270000247034}
+{"case": "pub", "edition": "node", "pair": 40, "ms": 217.99924200001897}
+{"case": "pub", "edition": "node", "pair": 41, "ms": 204.78931900001385}
+{"case": "pub", "edition": "rust", "pair": 41, "ms": 2.6058260000070277}
+{"case": "pub", "edition": "rust", "pair": 42, "ms": 2.239403999993783}
+{"case": "pub", "edition": "node", "pair": 42, "ms": 206.38656299999525}
+{"case": "pub", "edition": "node", "pair": 43, "ms": 204.6358869999949}
+{"case": "pub", "edition": "rust", "pair": 43, "ms": 2.6726030000077117}
+{"case": "pub", "edition": "rust", "pair": 44, "ms": 2.1665379999831202}
+{"case": "pub", "edition": "node", "pair": 44, "ms": 198.38776100002065}
+{"case": "pub", "edition": "node", "pair": 45, "ms": 182.19247600001154}
+{"case": "pub", "edition": "rust", "pair": 45, "ms": 2.8257059999816647}
+{"case": "pub", "edition": "rust", "pair": 46, "ms": 2.1868249999954514}
+{"case": "pub", "edition": "node", "pair": 46, "ms": 197.41514399999005}
+{"case": "pub", "edition": "node", "pair": 47, "ms": 187.35642000001462}
+{"case": "pub", "edition": "rust", "pair": 47, "ms": 3.5997900000097616}
+{"case": "pub", "edition": "rust", "pair": 48, "ms": 2.198433999978988}
+{"case": "pub", "edition": "node", "pair": 48, "ms": 196.8570800000009}
+{"case": "pub", "edition": "node", "pair": 49, "ms": 200.8796980000227}
+{"case": "pub", "edition": "rust", "pair": 49, "ms": 2.729896000005283}
+{"case": "pub", "edition": "rust", "pair": 50, "ms": 2.170449000004737}
+{"case": "pub", "edition": "node", "pair": 50, "ms": 202.20228799999518}
+{"case": "idle", "clients": 100, "edition": "node", "pair": 1, "position": 1, "log": "idle-1-node-100--.log", "seconds": 5.002156487500031, "received": 0, "puback": 0, "pubcomp": 0, "connects": 0, "rate": 0.0, "cpu_seconds": 0.08000000000000002, "broker_cores": 0.0037309908329812083, "busy_pct": 1.1033099297893645, "steal_pct": 0.0, "max_scrape_ms": 1.9074909999972078, "rss_mib": 129.61328125, "peak_mib": 129.61328125, "exit": 130}
+{"case": "idle", "clients": 100, "edition": "rust", "pair": 1, "position": 2, "log": "idle-1-rust-100--.log", "seconds": 5.002223285000014, "received": 0, "puback": 0, "pubcomp": 0, "connects": 0, "rate": 0.0, "cpu_seconds": 0.0, "broker_cores": 0.0038802746087334126, "busy_pct": 0.4008016032064132, "steal_pct": 0.0, "max_scrape_ms": 1.97596199998884, "rss_mib": 7.69140625, "peak_mib": 7.69140625, "exit": 130}
+{"case": "idle", "clients": 500, "edition": "rust", "pair": 1, "position": 1, "log": "idle-1-rust-500--.log", "seconds": 5.002062840000008, "received": 0, "puback": 0, "pubcomp": 0, "connects": 0, "rate": 0.0, "cpu_seconds": 0.0, "broker_cores": 0.007745204576438129, "busy_pct": 0.4024144869215318, "steal_pct": 0.0, "max_scrape_ms": 1.82402499999057, "rss_mib": 20.2734375, "peak_mib": 20.2734375, "exit": 130}
+{"case": "idle", "clients": 500, "edition": "node", "pair": 1, "position": 2, "log": "idle-1-node-500--.log", "seconds": 5.002018020999998, "received": 0, "puback": 0, "pubcomp": 0, "connects": 0, "rate": 0.0, "cpu_seconds": 0.09999999999999998, "broker_cores": 0.008322840866470492, "busy_pct": 1.2072434607645843, "steal_pct": 0.0, "max_scrape_ms": 1.7818780000027346, "rss_mib": 147.86328125, "peak_mib": 147.86328125, "exit": 130}
+{"case": "idle", "clients": 1000, "edition": "node", "pair": 1, "position": 1, "log": "idle-1-node-1000--.log", "seconds": 5.002176097500069, "received": 0, "puback": 0, "pubcomp": 0, "connects": 0, "rate": 0.0, "cpu_seconds": 0.04999999999999993, "broker_cores": 0.009053059931782854, "busy_pct": 0.9045226130653283, "steal_pct": 0.0, "max_scrape_ms": 1.8630860000143912, "rss_mib": 164.6640625, "peak_mib": 164.6640625, "exit": 130}
+{"case": "idle", "clients": 1000, "edition": "rust", "pair": 1, "position": 2, "log": "idle-1-rust-1000--.log", "seconds": 5.002082069999915, "received": 0, "puback": 0, "pubcomp": 0, "connects": 0, "rate": 0.0, "cpu_seconds": 0.0, "broker_cores": 0.008484067115676366, "busy_pct": 0.4020100502512558, "steal_pct": 0.0, "max_scrape_ms": 1.8590039999821784, "rss_mib": 35.97265625, "peak_mib": 35.97265625, "exit": 130}
+{"case": "idle", "clients": 5000, "edition": "rust", "pair": 1, "position": 1, "log": "idle-1-rust-5000--.log", "seconds": 5.001953522500003, "received": 0, "puback": 0, "pubcomp": 0, "connects": 0, "rate": 0.0, "cpu_seconds": 0.029999999999999916, "broker_cores": 0.017546944329889007, "busy_pct": 1.7171717171717171, "steal_pct": 0.0, "max_scrape_ms": 1.7244130000335645, "rss_mib": 161.21484375, "peak_mib": 161.21484375, "exit": 130}
+{"case": "idle", "clients": 5000, "edition": "node", "pair": 1, "position": 2, "log": "idle-1-node-5000--.log", "seconds": 5.001966665500049, "received": 0, "puback": 0, "pubcomp": 0, "connects": 0, "rate": 0.0, "cpu_seconds": 0.29000000000000004, "broker_cores": 0.019750631422915537, "busy_pct": 4.158215010141985, "steal_pct": 0.0, "max_scrape_ms": 1.6350499999475687, "rss_mib": 280.484375, "peak_mib": 280.609375, "exit": 130}
+{"case": "idle", "clients": 10000, "edition": "node", "pair": 1, "position": 1, "log": "idle-1-node-10000--.log", "seconds": 5.002026253500048, "received": 0, "puback": 0, "pubcomp": 0, "connects": 0, "rate": 0.0, "cpu_seconds": 0.3799999999999999, "broker_cores": 0.024157410192609145, "busy_pct": 5.4711246200607855, "steal_pct": 0.0, "max_scrape_ms": 1.6966410000236465, "rss_mib": 257.08984375, "peak_mib": 349.8671875, "exit": 130}
+{"case": "idle", "clients": 10000, "edition": "rust", "pair": 1, "position": 2, "log": "idle-1-rust-10000--.log", "seconds": 5.001972166500025, "received": 0, "puback": 0, "pubcomp": 0, "connects": 0, "rate": 0.0, "cpu_seconds": 0.06000000000000005, "broker_cores": 0.024977348102163035, "busy_pct": 2.228976697061802, "steal_pct": 0.0, "max_scrape_ms": 1.7042520000245531, "rss_mib": 317.30859375, "peak_mib": 317.30859375, "exit": 130}
+{"case": "publish", "qos": 0, "clients": 100, "interval_ms": 10, "target": 10000, "edition": "rust", "pair": 1, "position": 1, "log": "publish-1-rust-100-0-10.log", "seconds": 6.002193894499953, "received": 60023, "puback": 0, "pubcomp": 0, "connects": 0, "rate": 10000.176777861414, "cpu_seconds": 0.5800000000000001, "broker_cores": 0.122841416482002, "busy_pct": 13.137424373379424, "steal_pct": 0.0, "max_scrape_ms": 1.8131520000110868, "rss_mib": 9.19140625, "peak_mib": 9.19140625, "cpu_per_million": 9.662962531029773, "exit": 130}
+{"case": "publish", "qos": 0, "clients": 100, "interval_ms": 10, "target": 10000, "edition": "node", "pair": 1, "position": 2, "log": "publish-1-node-100-0-10.log", "seconds": 6.00212062449998, "received": 58526, "puback": 0, "pubcomp": 0, "connects": 0, "rate": 9750.887005020102, "cpu_seconds": 0.69, "broker_cores": 0.13557474947744635, "busy_pct": 17.317487266553478, "steal_pct": 0.0, "max_scrape_ms": 1.8213270000160264, "rss_mib": 165.86328125, "peak_mib": 174.36328125, "cpu_per_million": 11.789631958445819, "exit": 130}
+{"case": "publish", "qos": 0, "clients": 100, "interval_ms": 5, "target": 20000, "edition": "node", "pair": 1, "position": 1, "log": "publish-1-node-100-0-5.log", "seconds": 6.00217152950006, "received": 112881, "puback": 0, "pubcomp": 0, "connects": 0, "rate": 18806.693451728497, "cpu_seconds": 1.1800000000000002, "broker_cores": 0.25545121335906085, "busy_pct": 31.60577740016992, "steal_pct": 0.0, "max_scrape_ms": 1.8811750000509164, "rss_mib": 150.48046875, "peak_mib": 150.98046875, "cpu_per_million": 10.453486414897107, "exit": 130}
+{"case": "publish", "qos": 0, "clients": 100, "interval_ms": 5, "target": 20000, "edition": "rust", "pair": 1, "position": 2, "log": "publish-1-rust-100-0-5.log", "seconds": 6.002136733000043, "received": 120057, "puback": 0, "pubcomp": 0, "connects": 0, "rate": 20002.376710267312, "cpu_seconds": 1.0499999999999998, "broker_cores": 0.21941086292810225, "busy_pct": 29.638752052545158, "steal_pct": 0.0, "max_scrape_ms": 1.9104699999843433, "rss_mib": 9.0234375, "peak_mib": 9.0234375, "cpu_per_million": 8.74584572328144, "exit": 130}
+{"case": "publish", "qos": 0, "clients": 100, "interval_ms": 2, "target": 50000, "edition": "rust", "pair": 1, "position": 1, "log": "publish-1-rust-100-0-2.log", "seconds": 6.004687151999974, "received": 300201, "puback": 0, "pubcomp": 0, "connects": 0, "rate": 49994.4447397251, "cpu_seconds": 2.4499999999999997, "broker_cores": 0.5170455881229244, "busy_pct": 67.16529543754675, "steal_pct": 0.0, "max_scrape_ms": 4.163279000067632, "rss_mib": 9.37890625, "peak_mib": 9.37890625, "cpu_per_million": 8.161198663562079, "exit": 130}
+{"case": "publish", "qos": 0, "clients": 100, "interval_ms": 2, "target": 50000, "edition": "node", "pair": 1, "position": 2, "log": "publish-1-node-100-0-2.log", "seconds": 6.002401878499995, "received": 300134, "puback": 0, "pubcomp": 0, "connects": 0, "rate": 50002.31675174068, "cpu_seconds": 2.0199999999999996, "broker_cores": 0.4522787802202976, "busy_pct": 48.767605633802816, "steal_pct": 0.0, "max_scrape_ms": 1.9462520000388395, "rss_mib": 152.59375, "peak_mib": 153.21875, "cpu_per_million": 6.730327120552818, "exit": 130}
+{"case": "publish", "qos": 0, "clients": 100, "interval_ms": 1, "target": 100000, "edition": "node", "pair": 1, "position": 1, "log": "publish-1-node-100-0-1.log", "seconds": 6.002417392999973, "received": 599627, "puback": 0, "pubcomp": 0, "connects": 0, "rate": 99897.58471300009, "cpu_seconds": 2.79, "broker_cores": 0.6589680025605676, "busy_pct": 62.943722943722946, "steal_pct": 0.0, "max_scrape_ms": 1.9905039999912333, "rss_mib": 158.31640625, "peak_mib": 185.56640625, "cpu_per_million": 4.652892548200798, "exit": 130}
+{"case": "publish", "qos": 0, "clients": 100, "interval_ms": 1, "target": 100000, "edition": "rust", "pair": 1, "position": 2, "log": "publish-1-rust-100-0-1.log", "seconds": 6.0100555559999975, "received": 598434, "puback": 0, "pubcomp": 0, "connects": 0, "rate": 99572.12448769588, "cpu_seconds": 4.199999999999999, "broker_cores": 0.8081179873872036, "busy_pct": 97.44645799011532, "steal_pct": 0.0, "max_scrape_ms": 9.379181999975117, "rss_mib": 9.328125, "peak_mib": 9.453125, "cpu_per_million": 7.018317809482748, "exit": 130}
+{"case": "publish", "qos": 1, "clients": 100, "interval_ms": 10, "target": 10000, "edition": "rust", "pair": 1, "position": 1, "log": "publish-1-rust-100-1-10.log", "seconds": 6.002700117500012, "received": 60026, "puback": 60026, "pubcomp": 0, "connects": 0, "rate": 9999.833212557594, "cpu_seconds": 0.8500000000000001, "broker_cores": 0.2371312862773527, "busy_pct": 27.219430485762143, "steal_pct": 0.0, "max_scrape_ms": 1.7500849999123602, "rss_mib": 9.33984375, "peak_mib": 9.33984375, "cpu_per_million": 14.160530436810717, "exit": 130}
+{"case": "publish", "qos": 1, "clients": 100, "interval_ms": 10, "target": 10000, "edition": "node", "pair": 1, "position": 2, "log": "publish-1-node-100-1-10.log", "seconds": 6.002778604000014, "received": 58585, "puback": 58585, "pubcomp": 0, "connects": 0, "rate": 9759.646967649494, "cpu_seconds": 1.33, "broker_cores": 0.23147280478978594, "busy_pct": 29.69957081545065, "steal_pct": 0.0, "max_scrape_ms": 2.7142580000827365, "rss_mib": 169.640625, "peak_mib": 179.515625, "cpu_per_million": 22.70205684048818, "exit": 130}
+{"case": "publish", "qos": 1, "clients": 100, "interval_ms": 5, "target": 20000, "edition": "node", "pair": 1, "position": 1, "log": "publish-1-node-100-1-5.log", "seconds": 6.00327179650003, "received": 114702, "puback": 114702, "pubcomp": 0, "connects": 0, "rate": 19106.58119242118, "cpu_seconds": 2.33, "broker_cores": 0.4123836274485072, "busy_pct": 53.5064935064935, "steal_pct": 0.0, "max_scrape_ms": 3.74149899994336, "rss_mib": 203.03515625, "peak_mib": 229.03515625, "cpu_per_million": 20.313508046939024, "exit": 130}
+{"case": "publish", "qos": 1, "clients": 100, "interval_ms": 5, "target": 20000, "edition": "rust", "pair": 1, "position": 2, "log": "publish-1-rust-100-1-5.log", "seconds": 6.003300742999954, "received": 120056, "puback": 120056, "pubcomp": 0, "connects": 0, "rate": 19998.331774397484, "cpu_seconds": 1.54, "broker_cores": 0.4044831508452086, "busy_pct": 48.28150572831424, "steal_pct": 0.0, "max_scrape_ms": 2.95544199991582, "rss_mib": 9.46875, "peak_mib": 9.46875, "cpu_per_million": 12.827347237955621, "exit": 130}
+{"case": "publish", "qos": 1, "clients": 100, "interval_ms": 2, "target": 50000, "edition": "rust", "pair": 1, "position": 1, "log": "publish-1-rust-100-1-2.log", "seconds": 6.026267168499999, "received": 300873, "puback": 300873, "pubcomp": 0, "connects": 0, "rate": 49926.92683336349, "cpu_seconds": 3.36, "broker_cores": 0.8658437892156651, "busy_pct": 99.08561928512053, "steal_pct": 0.0, "max_scrape_ms": 38.84069599996565, "rss_mib": 10.30078125, "peak_mib": 10.30078125, "cpu_per_million": 11.167502567528492, "exit": 130}
+{"case": "publish", "qos": 1, "clients": 100, "interval_ms": 2, "target": 50000, "edition": "node", "pair": 1, "position": 2, "log": "publish-1-node-100-1-2.log", "seconds": 6.004403345000014, "received": 296877, "puback": 296877, "pubcomp": 0, "connects": 0, "rate": 49443.21407841719, "cpu_seconds": 3.5700000000000003, "broker_cores": 0.7825107225537308, "busy_pct": 94.29787234042554, "steal_pct": 0.0, "max_scrape_ms": 2.773445000002539, "rss_mib": 190.51171875, "peak_mib": 191.13671875, "cpu_per_million": 12.025182146141333, "exit": 130}
+{"case": "publish", "qos": 1, "clients": 100, "interval_ms": 1, "target": 100000, "edition": "node", "pair": 1, "position": 1, "log": "publish-1-node-100-1-1.log", "seconds": 6.015613365000036, "received": 353543, "puback": 353543, "pubcomp": 0, "connects": 0, "rate": 58770.89808613355, "cpu_seconds": 3.79, "broker_cores": 0.8963716038289603, "busy_pct": 95.95619208087615, "steal_pct": 0.0, "max_scrape_ms": 28.331779000041024, "rss_mib": 316.7890625, "peak_mib": 357.2890625, "cpu_per_million": 10.720053854835196, "exit": 130}
+{"case": "publish", "qos": 1, "clients": 100, "interval_ms": 1, "target": 100000, "edition": "rust", "pair": 1, "position": 2, "log": "publish-1-rust-100-1-1.log", "seconds": 6.0654526180001085, "received": 342759, "puback": 342760, "pubcomp": 0, "connects": 0, "rate": 56510.044935939826, "cpu_seconds": 3.53, "broker_cores": 0.8909560984719757, "busy_pct": 99.91755976916735, "steal_pct": 0.0, "max_scrape_ms": 68.16661499999555, "rss_mib": 12.671875, "peak_mib": 12.828125, "cpu_per_million": 10.29878135949749, "exit": 130}
+{"case": "publish", "qos": 2, "clients": 100, "interval_ms": 10, "target": 10000, "edition": "rust", "pair": 1, "position": 1, "log": "publish-1-rust-100-2-10.log", "seconds": 6.003180605500006, "received": 60031, "puback": 0, "pubcomp": 60016, "connects": 0, "rate": 9999.865728677341, "cpu_seconds": 1.25, "broker_cores": 0.3803282209947477, "busy_pct": 42.63698630136986, "steal_pct": 0.0, "max_scrape_ms": 3.066782000018975, "rss_mib": 9.51171875, "peak_mib": 9.51171875, "cpu_per_million": 20.822575002915162, "exit": 130}
+{"case": "publish", "qos": 2, "clients": 100, "interval_ms": 10, "target": 10000, "edition": "node", "pair": 1, "position": 2, "log": "publish-1-node-100-2-10.log", "seconds": 6.003444599999966, "received": 58898, "puback": 0, "pubcomp": 58885, "connects": 0, "rate": 9810.701009883614, "cpu_seconds": 2.25, "broker_cores": 0.38045258217257877, "busy_pct": 52.368647717484926, "steal_pct": 0.0, "max_scrape_ms": 2.9004949999489327, "rss_mib": 215.125, "peak_mib": 230.0, "cpu_per_million": 38.201636727902475, "exit": 130}
+{"case": "publish", "qos": 2, "clients": 100, "interval_ms": 5, "target": 20000, "edition": "node", "pair": 1, "position": 1, "log": "publish-1-node-100-2-5.log", "seconds": 6.007265349000136, "received": 116233, "puback": 0, "pubcomp": 116191, "connects": 0, "rate": 19348.7374449584, "cpu_seconds": 3.7199999999999998, "broker_cores": 0.6454339495167033, "busy_pct": 90.56603773584906, "steal_pct": 0.0, "max_scrape_ms": 6.177069000045776, "rss_mib": 189.5390625, "peak_mib": 192.2890625, "cpu_per_million": 32.00468025431675, "exit": 130}
+{"case": "publish", "qos": 2, "clients": 100, "interval_ms": 5, "target": 20000, "edition": "rust", "pair": 1, "position": 2, "log": "publish-1-rust-100-2-5.log", "seconds": 6.004183608999938, "received": 120084, "puback": 0, "pubcomp": 120080, "connects": 0, "rate": 20000.05459859701, "cpu_seconds": 2.26, "broker_cores": 0.6564021450130906, "busy_pct": 76.55462184873949, "steal_pct": 0.0, "max_scrape_ms": 3.5923570000022664, "rss_mib": 9.5625, "peak_mib": 9.5625, "cpu_per_million": 18.82015922187802, "exit": 130}
+{"case": "publish", "qos": 2, "clients": 100, "interval_ms": 2, "target": 50000, "edition": "rust", "pair": 1, "position": 1, "log": "publish-1-rust-100-2-2.log", "seconds": 6.035540681499924, "received": 224112, "puback": 0, "pubcomp": 224445, "connects": 0, "rate": 37132.05027131136, "cpu_seconds": 3.0900000000000003, "broker_cores": 0.9552882341880189, "busy_pct": 100.0, "steal_pct": 0.0, "max_scrape_ms": 39.18002599993997, "rss_mib": 12.59765625, "peak_mib": 12.72265625, "cpu_per_million": 13.787748982651534, "exit": 130}
+{"case": "publish", "qos": 2, "clients": 100, "interval_ms": 2, "target": 50000, "edition": "node", "pair": 1, "position": 2, "log": "publish-1-node-100-2-2.log", "seconds": 6.026993014500022, "received": 198871, "puback": 0, "pubcomp": 198791, "connects": 0, "rate": 32996.71984380052, "cpu_seconds": 3.7500000000000004, "broker_cores": 0.8585198269769767, "busy_pct": 97.04391891891892, "steal_pct": 0.0, "max_scrape_ms": 31.762750999973832, "rss_mib": 346.9765625, "peak_mib": 357.4765625, "cpu_per_million": 18.85644462993599, "exit": 130}
+{"case": "publish", "qos": 2, "clients": 100, "interval_ms": 1, "target": 100000, "edition": "node", "pair": 1, "position": 1, "log": "publish-1-node-100-2-1.log", "seconds": 6.010203219499999, "received": 198282, "puback": 0, "pubcomp": 198116, "connects": 0, "rate": 32990.89777142269, "cpu_seconds": 3.73, "broker_cores": 0.8676368850692242, "busy_pct": 97.97979797979798, "steal_pct": 0.0, "max_scrape_ms": 10.379552000017611, "rss_mib": 281.96875, "peak_mib": 287.71875, "cpu_per_million": 18.811591571600044, "exit": 130}
+{"case": "publish", "qos": 2, "clients": 100, "interval_ms": 1, "target": 100000, "edition": "rust", "pair": 1, "position": 2, "log": "publish-1-rust-100-2-1.log", "seconds": 6.051712589499971, "received": 214804, "puback": 0, "pubcomp": 214698, "connects": 0, "rate": 35494.7457968668, "cpu_seconds": 3.08, "broker_cores": 0.9331330456436289, "busy_pct": 99.91742361684558, "steal_pct": 0.0, "max_scrape_ms": 51.818483000033666, "rss_mib": 12.5, "peak_mib": 12.625, "cpu_per_million": 14.338652911491407, "exit": 130}

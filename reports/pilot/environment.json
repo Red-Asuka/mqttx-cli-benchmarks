@@ -1,0 +1,66 @@
+{
+  "sources": {
+    "node": {
+      "source": "https://github.com/emqx/MQTTX/releases/tag/v1.14.1",
+      "tag": "v1.14.1",
+      "asset": "mqttx-cli-linux-x64",
+      "sha256": "37700f62bef8393e830f64904975bbd5b51875cd9f922ad02c6012dee01586cd",
+      "size": 83076981,
+      "version": "1.14.1"
+    },
+    "rust": {
+      "source": "https://github.com/emqx/MQTTX/actions/runs/51526130363",
+      "commit": "3916114f80e0ef410a84eab3db4d938568db4698",
+      "artifact_id": "17744740114",
+      "asset": "mqttx-cli-rs-linux-x64",
+      "archive_sha256": "fccbe2b9558710428d9d16405e78a3f1032f92675bd4e3b365d44e4aa4a871cf",
+      "sha256": "1dc670b8c212f378c22b49310f68700bdf52f7487672663353663f7b08abf46c",
+      "size": 3180752,
+      "version": "0.1.0-preview-rs.1"
+    }
+  },
+  "broker": "emqx/emqx:6.3.3",
+  "cpus": 2,
+  "cpu": "Intel(R) Xeon(R) 6975P-C",
+  "memory_mib": 7776.2421875,
+  "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.39",
+  "runner_image": "20261129.29.1",
+  "commit": "81a48ae2508221772b6aceaded3fc3fa69d1ca2e",
+  "run": "51531297463",
+  "nofile": 65536,
+  "utc": "2026-12-24T06:58:01Z",
+  "profile": "pilot",
+  "config": {
+    "rounds": 1,
+    "warmup": 2,
+    "idle": 5,
+    "publish": 6,
+    "interval": 5
+  },
+  "image": "sha256:96ed6df9612314b73486a11259e37b4471e71cd5bbb97698fe84e2339704b8df",
+  "clients": [
+    100,
+    500,
+    1000,
+    5000,
+    10000
+  ],
+  "loads": [
+    [
+      100,
+      10
+    ],
+    [
+      100,
+      5
+    ],
+    [
+      100,
+      2
+    ],
+    [
+      100,
+      1
+    ]
+  ]
+}

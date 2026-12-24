@@ -2,6 +2,20 @@
 
 Compare packaged Node and Rust editions of MQTTX CLI on a single Linux x86-64 runner. Each job measures command latency, idle memory, broker ingress, CPU cost and executable size. EMQX runs locally with ephemeral ports bound to loopback.
 
+## First complete pilot
+
+[Workflow run](https://github.com/Red-Asuka/mqttx-cli-benchmarks/actions/runs/51531297463) · [Results](reports/pilot/summary.md) · [Samples](reports/pilot/samples.csv) · [Environment](reports/pilot/environment.json) · [Earlier, incomplete calibration](reports/initial-stress/summary.md)
+
+![Node v1.14.1 and Rust 0.1.0-preview-rs.1 on a two-vCPU Linux host](reports/pilot/overview.png)
+
+Each edition passed the fixed-count check at QoS 0, 1 and 2. There were 50 measured launches per command and one pair per load on this Intel runner. The earlier calibration used a different AMD runner and a faster connection ramp. The two runs are archived separately.
+
+- The median QoS 1 publish command took 200.04 ms for Node and 2.52 ms for Rust, including process startup and exit on loopback.
+- Idle memory crossed over at the high end. At 10,000 verified connections, the five-second RSS medians were 257.09 MiB for Node and 317.31 MiB for Rust. The corresponding sampled peaks were 349.87 and 317.31 MiB. Check longer windows before drawing conclusions about per-client memory.
+- At the 10k target Rust used less CLI CPU per million packets at each QoS. At 100k for QoS 0, Node used 4.65 CPU seconds per million and Rust used 7.02 with similar ingress. QoS 1 and 2 approached full host utilization at the top load.
+
+Use `reports/pilot` as the input to the rendering command below to regenerate the figures from the archived measurements. The pilot is exploratory.
+
 ## Run a comparison
 
 Open [Actions → MQTTX CLI benchmarks](https://github.com/Red-Asuka/mqttx-cli-benchmarks/actions/workflows/benchmark.yml), choose **Run workflow** on `main`, then select the two builds and a profile.
