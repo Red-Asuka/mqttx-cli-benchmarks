@@ -120,3 +120,15 @@ After [a 4-vCPU run](https://github.com/Red-Asuka/mqttx-cli-benchmarks/actions/r
 | Sustained load | 100 QoS 0 publishers at a 10k/s aggregate target for 300 s. Ten consecutive 30 s windows contain counter and CPU deltas. RSS is sampled each second. This is a short stability check. |
 
 Every rate comparison uses actual broker traffic or verified client deliveries. CPU per million is shown only for successful matched pairs meeting the same 95% and 1.05 thresholds as the standard tests. For idle clients, divide process CPU seconds by elapsed seconds to get average cores. Idle observations exclude connection setup. Varying publish rate at 100 clients cannot establish the cost of adding more active connections.
+
+## Release comparison on Linux x64
+
+Run the two published binaries on the same Ubuntu runner.
+
+```sh
+gh workflow run benchmark.yml -R Red-Asuka/mqttx-cli-benchmarks \
+  --ref bench/preview-release-linux-x64 -f profile=release \
+  -f node=v1.14.1 -f rust=cli-rs-v0.1.0-preview-rs.1
+```
+
+The release profile checks the executable digests, warms each command five times and measures 50 paired process launches. One-shot publishing uses QoS 1 with TCP or TLS on loopback. The TLS case skips verification of the broker's test certificate. Each of three rounds also captures 5,000 JSON subscription messages and runs 100 publishers for each QoS level at aggregate targets of 10,000 and 100,000 messages per second. The publishing window is six seconds after two seconds of warmup. See `environment.json` and `release.jsonl` in the workflow artifact for inputs and measurements.

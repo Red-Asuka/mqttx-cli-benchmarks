@@ -18,7 +18,7 @@ on:
         required: true
         default: pilot
         type: choice
-        options: [pilot, compare, full]
+        options: [pilot, compare, full, release]
 
 permissions:
   contents: read
@@ -66,7 +66,11 @@ jobs:
           NODE_TAG: ${{ inputs.node }}
           RUST_SOURCE: ${{ inputs.rust }}
         run: .venv/bin/python fetch.py "$NODE_TAG" "$RUST_SOURCE"
+      - name: Measure release binaries on the same Linux x64 runner
+        if: inputs.profile == 'release'
+        run: .venv/bin/python release.py
       - name: Run Node and Rust sequentially against local EMQX
+        if: inputs.profile != 'release'
         env:
           PROFILE: ${{ inputs.profile }}
         run: .venv/bin/python benchmark.py "$PROFILE"
